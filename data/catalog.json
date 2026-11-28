@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T16:54:35.817Z",
+ "updatedAt": "2026-11-28T15:47:02.180Z",
  "apps": [
   {
    "id": "1002043426-lingokids-games-shows",
@@ -77,13 +77,13 @@
    "id": "1016445476-ilightningcam-ai",
    "store": "app_store",
    "storeId": "1016445476",
-   "name": "iLightningCam AI",
+   "name": "iLightningCam: Storm Camera",
    "developer": "Florian Stiassny",
    "genre": "Photo & Video",
    "isGame": false,
-   "storeUrl": "https://apps.apple.com/us/app/ilightningcam-ai/id1016445476",
+   "storeUrl": "https://apps.apple.com/us/app/ilightningcam-storm-camera/id1016445476",
    "iconColor": "#21170a",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/6c/6e/896c6e8c-aeba-2cd6-e939-32747ce27af0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/c2/5b/c5c25b6b-ec40-d61d-17b4-5f570ad02ec6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1019382747-filmora-ai-video-editor-maker",
@@ -419,7 +419,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/bill-tracker-pro-budget-saver/id1059461492",
    "iconColor": "#068efe",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/de/c1/a5dec18c-353c-86b2-7d44-d75b6189d1fe/billtrackerproicon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/de/3c/b0de3c42-4be2-f2b8-af64-df2246d5e4c0/billtrackerproicon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1061824308-good-chime",
@@ -1079,7 +1079,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/grammarly-ai-keyboard-voice/id1158877342",
    "iconColor": "#f5f5f5",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/8e/b5/878eb5f1-8bb3-bdd3-19e3-07dfa1c0f2b0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/a7/8b/e7a78bf4-5334-6ae9-efad-5447200fc8a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1161865954-party-in-my-dorm-campus-life",
@@ -1187,7 +1187,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/tor-browser-ornet-onion-vpn/id1177964608",
    "iconColor": "#934fb6",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/63/dc/4d63dc89-3ec1-470e-1b6b-0541e42925fb/AppIcon-Old-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/e7/70/87e770d8-2d6a-eba6-7e0e-82ac7da4dd57/AppIcon-Old-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1179825084-christmas-cards-greeting",
@@ -1319,7 +1319,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/faladdin-astrology-horoscope/id1201725025",
    "iconColor": "#232323",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/d4/9f/c9d49f99-cbf4-2b62-ce35-1b78ba9c9421/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/1d/a6/6a1da6c7-a756-155d-e0fc-0f46c7cc66fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1204894451-send-love-greeting-cards",
@@ -2099,7 +2099,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/weather-now-live-storm-radar/id1371461117",
    "iconColor": "#eff4fc",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/fa/92/c1fa9283-73c8-1286-c510-b6634393182e/AppIconLite-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/3f/3a/5f3f3a04-b4ab-6232-0dad-14daed5f0d01/AppIconLite-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1377729521-pluck-it-hairs-and-emotions",
@@ -2675,14 +2675,14 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/transcribe-audio-to-text-notes/id1460290478",
    "iconColor": "#1ad94a",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/2f/d0/432fd07f-21b6-5974-0406-ebc1207a4102/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/19/f8/1519f855-dbcc-6eab-2014-30ed747a800c/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1460564684-animal-restaurant",
    "store": "app_store",
    "storeId": "1460564684",
    "name": "animal restaurant",
-   "developer": "伟 王",
+   "developer": "DHGames Limited",
    "genre": "Games",
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/animal-restaurant/id1460564684",
@@ -2843,7 +2843,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/breeze-no-chat-dating-app/id1478108023",
    "iconColor": "#29061c",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/05/b0/cf05b0d5-5e2f-945d-f42e-9b67be2c34b0/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/0b/d4/500bd45a-1cc0-fd61-21d6-a9acf5fba55c/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1480168311-medat-2go-by-medbreaker",
@@ -3047,7 +3047,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/bubble-pop-origin-puzzle-game/id1487907763",
    "iconColor": "#2b1d0b",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/7f/c5/fe7fc59a-a79f-5f73-f891-465e04355380/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/c7/27/ebc727db-bcf2-2f96-b6b7-391f1a3fed5a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1489084813-chalkboard-sports",
@@ -3281,13 +3281,13 @@
    "id": "1506496657-erudite-trivia-spin-the-brain",
    "store": "app_store",
    "storeId": "1506496657",
-   "name": "Erudite Trivia: Spin the Brain",
+   "name": "Erudite: Brain Trivia Games",
    "developer": "Mioris LTD",
    "genre": "Games",
    "isGame": true,
-   "storeUrl": "https://apps.apple.com/us/app/erudite-trivia-spin-the-brain/id1506496657",
-   "iconColor": "#0c1750",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/a6/30/67a63058-5c55-ac07-ae01-b2038bcf80a8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+   "storeUrl": "https://apps.apple.com/us/app/erudite-brain-trivia-games/id1506496657",
+   "iconColor": "#240957",
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/dc/bd/dbdcbd67-c8c7-891d-0d36-c14bcaef0ca6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1508115448-confirmed-sneakers-more",
@@ -3354,7 +3354,7 @@
    "store": "app_store",
    "storeId": "1510944943",
    "name": "Cleanup: Phone Storage Cleaner",
-   "developer": "DEEP FLOW SOFTWARE SERVICES",
+   "developer": "CODEWAY TECHNOLOGIES - FZCO",
    "genre": "Utilities",
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/cleanup-phone-storage-cleaner/id1510944943",
@@ -3707,7 +3707,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/dancebit-home-dance-workouts/id1542181484",
    "iconColor": "#5c6df4",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/1e/36/281e3625-29f5-f197-b3c3-8e2a6ef1f85f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/28/a0/cf28a02f-1578-cddd-f59e-0e9779ad0734/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1542571008-gauth-ai-study-companion",
@@ -4091,7 +4091,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/storygraph-reading-tracker/id1570489264",
    "iconColor": "#fefefe",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/7f/85/bd7f8533-0a53-3eac-03a8-203747893dde/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/93/5b/c6935b5d-2d9d-4170-0ba9-c1dd73098bec/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1572670746-little-lunches-kids-meals",
@@ -4343,7 +4343,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/clever-brain-training-games/id1599756543",
    "iconColor": "#21275e",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/95/c5/f095c530-64d0-c8cf-23f5-b353aad3bc11/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/3b/a7/6f3ba7a8-d25d-d9f3-b2ae-5f9e21861b7f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1600525061-locket-widget",
@@ -4535,7 +4535,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/block-blast/id1617391485",
    "iconColor": "#1c1558",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/6a/19/066a19c3-533a-aad3-bce3-1fdadda04df4/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/5d/b9/b05db9d7-4bb2-75f1-acb5-6f61dbe2f87f/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1619182055-world-reborn",
@@ -4823,7 +4823,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/block-crush/id1638139403",
    "iconColor": "#542c1a",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/f1/ea/faf1ea6b-2d24-6b9e-67ec-233b7c5b6781/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/4b/f2/ff4bf21f-c38a-8814-79a3-486118b937ba/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1639875485-simply-draw-learn-to-draw",
@@ -6599,7 +6599,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/dmv-genie-permit-test-2026/id513850893",
    "iconColor": "#035dfe",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/90/77/f99077c0-8d2b-e336-31a3-2b52811cd701/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/27/f1/5627f108-a669-5bcb-d183-d8c3e2dbe7b6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "515673004-hygrometer-humidity",
@@ -7019,7 +7019,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/pocket-radar-weather-map/id574399713",
    "iconColor": "#031b52",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/f0/cb/e2f0cb89-a819-b7d9-e24d-330886ff40b9/PocketRadarAppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/f7/ec/b8f7ec34-02e7-ded9-ab6e-f278632a8e5c/PocketRadarAppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
   },
   {
    "id": "577232024-lumosity-brain-training-games",
@@ -7079,7 +7079,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/bring-grocery-shopping-list/id580669177",
    "iconColor": "#303e47",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/a1/cc/eba1cc23-e9a6-1217-f300-16678e5c4852/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/61/d3/3961d359-319d-2fbd-375e-8f5f1084662d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "581264644-qatar-airways",
@@ -7715,7 +7715,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/blossom-sort-flower-games/id6451460845",
    "iconColor": "#0c1121",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/dd/bc/a9ddbcb4-0139-1608-268f-69220a9173e1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/75/58/af75584a-5b8a-2668-4b8c-bf3f7a6f1865/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6451491556-wave-ai-note-taker-recorder",
@@ -8027,7 +8027,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/astra-life-advice/id6473748536",
    "iconColor": "#010101",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/16/50/2016507d-53d8-384d-d514-04b5b1767125/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/4a/44/a24a4461-3bf0-8ad4-d684-f5d93e0d8a25/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6473904105-melkah-find-your-life-partner",
@@ -8411,7 +8411,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/haven-bible-chat/id6503387382",
    "iconColor": "#fcf8f5",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/af/cc/7fafcc51-44a8-3ab0-f17f-6ee026e6b541/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/97/43/e89743f5-31a2-feb5-b597-a9c0a0b91879/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6503916757-passion-trade",
@@ -8831,7 +8831,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/bus-escape-traffic-jam/id6689516366",
    "iconColor": "#ede3cc",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/85/73/2f8573fe-0599-79ad-b81b-17ddc88226f2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/0a/ce/590ace9f-9644-bf35-7cd4-e571db3bbb4c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6702013570-koco-widgets-app-launcher",
@@ -9743,7 +9743,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/dealseek-coupons-discounts/id6745274862",
    "iconColor": "#ff6329",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/54/9d/4c549d27-f758-bb30-d7d3-9e65dd25c1ef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/86/e6/4086e638-406e-393a-6b95-43b726ccc988/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6745523708-camoag",
@@ -9791,7 +9791,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/de/app/e%C3%BCr-ear-einfach-buchhaltung/id6745961146",
    "iconColor": "#251821",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/80/47/eb8047f3-929f-422f-d0dc-78bd4b3e5a0b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/6d/69/b86d696e-c39d-1cb2-c76d-da7e34cea148/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6745964306-minipuzzles-daily-challenges",
@@ -9851,7 +9851,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/kingdom-rush-battles-td-game/id6746510979",
    "iconColor": "#f2a125",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/3a/3b/d73a3b54-da58-4c01-4fef-e67ec956c7c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/08/b1/2008b167-8af3-cbd8-f4e9-0cccc44b56ee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6746701133-design-family-life",
@@ -9959,7 +9959,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/mahjong-blast/id6747492600",
    "iconColor": "#215f22",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/d3/27/d1d32715-485e-a468-7998-ca870ca0808e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/f5/4f/43f54fb8-5e00-ed6e-d1cb-0e546dca9159/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6747580630-ai-video-generator-luhm",
@@ -10589,13 +10589,13 @@
    "id": "6755181812-seenless-anon-story-viewer",
    "store": "app_store",
    "storeId": "6755181812",
-   "name": "Story Viewer - Seenless",
+   "name": "Insta Story Viewer - Seenless",
    "developer": "Serhat Kaflan",
    "genre": "Social Networking",
    "isGame": false,
-   "storeUrl": "https://apps.apple.com/us/app/story-viewer-seenless/id6755181812",
+   "storeUrl": "https://apps.apple.com/us/app/insta-story-viewer-seenless/id6755181812",
    "iconColor": "#e8265e",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/cd/bc/58cdbcef-40fa-f5c4-f9a0-9b410f4a2cd3/AppIcon-0-0-1x_U007emarketing-0-3-85-220.jpeg/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/79/41/04794117-a8e6-5cdf-16ee-ec2b02aa8c80/AppIcon-0-0-1x_U007emarketing-0-3-85-220.jpeg/512x512bb.jpg"
   },
   {
    "id": "6755183085-yarn-loop-knit-puzzle",
@@ -10643,7 +10643,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/caddy/id6755465172",
    "iconColor": "#e9e9e9",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/e5/ce/e4e5ce33-f582-0d1d-e4ff-337ed617e82e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/3f/74/ce3f7450-fb00-bf39-72a0-fa8070bca4d7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6755528083-clean-ai-phone-storage-cleanup",
@@ -10931,7 +10931,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/provideo-vlog-video-maker/id6756776435",
    "iconColor": "#060606",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/03/41/1a034181-a333-e2df-9582-4a7007d88f3d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/6c/4d/336c4d45-4324-7151-c83a-62e953ead303/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6756786576-shiptrip-cruise-journal",
@@ -11087,7 +11087,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/merotalk-line-analysis/id6757545135",
    "iconColor": "#f9e3f3",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/48/76/00487640-9658-cb38-6986-58216508567a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/f5/a8/35f5a87f-4914-6f94-bf26-f8a7a0845644/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6757609398-matchday-soccer-card-game",
@@ -11279,7 +11279,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/au/app/dete-grocery-prices/id6758561719",
    "iconColor": "#4db6ac",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/44/53/9d4453c9-7e0d-a5f6-21ba-3473e03e8d61/AppIconFlat-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/36/2f/43362f96-b706-25a0-808a-77665781ced9/AppIconFlat-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6758594564-geotrivia-geography-games",
@@ -11939,7 +11939,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/agentsroom-dev-remote-control/id6761265182",
    "iconColor": "#0c0c0c",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/8d/bc/ed8dbc90-57dd-147f-2bab-4c701af68fff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/b5/7f/b7b57ff0-7c1c-fa1e-ef6f-92eab2cb93c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6761265689-large-video-tool",
@@ -12011,7 +12011,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/magmasync-volcano-tracker/id6761513082",
    "iconColor": "#f4f4f4",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/bf/03/05bf03ca-44a1-8b20-1958-67900e5a35df/MagmaSync_Icon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/4d/5e/eb4d5e37-ba29-c6ef-4f82-de925a839234/MagmaSync_Icon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6761614513-saferoom-travel-privacy",
@@ -12893,13 +12893,13 @@
    "id": "6780199923-noctis-light-pollution-map",
    "store": "app_store",
    "storeId": "6780199923",
-   "name": "Noctis: Stargazing & Milky Way",
+   "name": "Light Pollution & Dark Sky Map",
    "developer": "Ahmet Giray Ucar",
    "genre": "Weather",
    "isGame": false,
-   "storeUrl": "https://apps.apple.com/us/app/noctis-stargazing-milky-way/id6780199923",
+   "storeUrl": "https://apps.apple.com/us/app/light-pollution-dark-sky-map/id6780199923",
    "iconColor": "#030409",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/36/7e/35367eb0-83fc-cff5-1ff5-1514a389dc70/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/40/81/ff408181-5066-2b69-1aa9-532aeb2931a3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6780274963-neuf-devine-9",
@@ -12995,7 +12995,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/zoodoku/id6781525746",
    "iconColor": "#f1e9e4",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/04/c6/4004c65a-44e8-b014-a76b-c7835ddaa2d6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/be/98/6abe983e-b845-4815-72e8-e041a319d9fb/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6781699989-sportvitals-daily-readiness",
@@ -13835,7 +13835,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/code-blue-monitor/id6800759641",
    "iconColor": "#ebf688",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/a2/74/18a274ea-8f53-0d03-195f-192f3ca6605c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/47/5b/6d475b50-0e7a-c3b1-0b07-cdeaac3a0bed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6801256233-halcyon-forecast",
@@ -15371,7 +15371,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/flipkart-online-shopping-app/id742044692",
    "iconColor": "#fee400",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/e3/e2/f2e3e29b-043b-48c5-471b-c120aa0111a6/AppIcon-fk-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/64/3a/12643af2-fb58-50bd-7e1e-0a66d0c98b7e/AppIcon-fk-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "774381416-skyalert-alerta-si-smica-mx",
@@ -15598,8 +15598,8 @@
    "genre": "Health & Fitness",
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917",
-   "iconColor": "#edb9aa",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/ca/9c/fbca9c16-fd3a-7ba0-9f74-95e72e9ea9ae/0_iam-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
+   "iconColor": "#ebd9d3",
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/06/f4/9706f40b-3cd3-2f05-6455-d005bc5e47b1/0_iam-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "876336838-fm",
@@ -17266,8 +17266,8 @@
    "genre": "Shopping",
    "isGame": false,
    "storeUrl": "https://play.google.com/store/apps/details?id=br.com.meliuz",
-   "iconColor": "#fd8eb6",
-   "iconUrl": "https://play-lh.googleusercontent.com/crrnE4055drTSBX9d355Vi1m0vnoWhnct9VRHbthah5diSR5ItC1MX6JNBlJA6ZEQQe9YT1vq2Kmjzu3Zbzv=s512"
+   "iconColor": "#fd9cbf",
+   "iconUrl": "https://play-lh.googleusercontent.com/NveBJ649Fy_ymDLVw9F-CyDDi8ipNyydlrsgQWRKWJgHjD6dB63EdDIAX4eFdp-igDIvslYw9_dMyP-LkWSY0g=s512"
   },
   {
    "id": "gp-br-com-quintoandar-inquilinos",
@@ -150289,7 +150289,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "1506496657-erudite-trivia-spin-the-brain-screenshot-v2-1",
@@ -150327,7 +150327,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "1506496657-erudite-trivia-spin-the-brain-screenshot-v2-2",
@@ -150365,7 +150365,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "1506496657-erudite-trivia-spin-the-brain-screenshot-v2-3",
@@ -150403,7 +150403,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "1506496657-erudite-trivia-spin-the-brain-screenshot-v2-4",
@@ -150441,7 +150441,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "1506496657-erudite-trivia-spin-the-brain-screenshot-v2-5",
@@ -150479,6 +150479,196 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-09",
+   "lastSeenAt": "2026-11-28"
+  },
+  {
+   "id": "1506496657-erudite-trivia-spin-the-brain-screenshot-v3-0",
+   "appId": "1506496657-erudite-trivia-spin-the-brain",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 222,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/93/f3/c293f33a-64d8-2b38-8ce7-5ce67c42d9da/iPhone_6.7_U0022_Display-screenshot_1.jpg/320x480bb.jpg",
+   "hash": "98972c90220d2bda",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#29235d",
+     "pct": 31
+    },
+    {
+     "hex": "#f5f5f5",
+     "pct": 18
+    },
+    {
+     "hex": "#5a2b67",
+     "pct": 9
+    },
+    {
+     "hex": "#15141d",
+     "pct": 8
+    },
+    {
+     "hex": "#685ef2",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1506496657-erudite-trivia-spin-the-brain-screenshot-v3-1",
+   "appId": "1506496657-erudite-trivia-spin-the-brain",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 222,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/6d/94/a26d94bf-d778-8e5e-0427-e874e7cabfbc/iPhone_6.7_U0022_Display-screenshot_2.jpg/320x480bb.jpg",
+   "hash": "323297931e28c29d",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#282e62",
+     "pct": 37
+    },
+    {
+     "hex": "#f9f9fa",
+     "pct": 21
+    },
+    {
+     "hex": "#5e61db",
+     "pct": 11
+    },
+    {
+     "hex": "#9295e5",
+     "pct": 3
+    },
+    {
+     "hex": "#0de00c",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1506496657-erudite-trivia-spin-the-brain-screenshot-v3-2",
+   "appId": "1506496657-erudite-trivia-spin-the-brain",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 222,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/9b/28/569b285b-6b8d-8c08-4265-5a7b45e2ac94/iPhone_6.7_U0022_Display-screenshot_3.jpg/320x480bb.jpg",
+   "hash": "b38f296d2d292b2b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#252c5b",
+     "pct": 41
+    },
+    {
+     "hex": "#efeff1",
+     "pct": 22
+    },
+    {
+     "hex": "#a0a1a5",
+     "pct": 7
+    },
+    {
+     "hex": "#585969",
+     "pct": 7
+    },
+    {
+     "hex": "#60688f",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1506496657-erudite-trivia-spin-the-brain-screenshot-v3-3",
+   "appId": "1506496657-erudite-trivia-spin-the-brain",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 222,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/c3/23/31c3234d-0f6f-8b9d-bf15-f050775acac2/iPhone_6.7_U0022_Display-screenshot_4.jpg/320x480bb.jpg",
+   "hash": "2b6b692d2cedbd92",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#262b5f",
+     "pct": 39
+    },
+    {
+     "hex": "#f7f7f8",
+     "pct": 22
+    },
+    {
+     "hex": "#60595f",
+     "pct": 5
+    },
+    {
+     "hex": "#1b1b30",
+     "pct": 3
+    },
+    {
+     "hex": "#9e9d9e",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1506496657-erudite-trivia-spin-the-brain-screenshot-v3-4",
+   "appId": "1506496657-erudite-trivia-spin-the-brain",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 222,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/24/15/4b24156d-a066-846b-9ed3-3cfd0963d319/iPhone_6.7_U0022_Display-screenshot_5.jpg/320x480bb.jpg",
+   "hash": "b6b73b0f0f0f1706",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#242b5a",
+     "pct": 24
+    },
+    {
+     "hex": "#faf9f9",
+     "pct": 17
+    },
+    {
+     "hex": "#5e5a9d",
+     "pct": 10
+    },
+    {
+     "hex": "#264770",
+     "pct": 7
+    },
+    {
+     "hex": "#1b1e2d",
+     "pct": 7
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-11-28",
    "lastSeenAt": null
   },
   {
@@ -150565,6 +150755,49 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-09",
+   "lastSeenAt": "2026-11-28"
+  },
+  {
+   "id": "1506496657-erudite-trivia-spin-the-brain-search_banner-v3-0",
+   "appId": "1506496657-erudite-trivia-spin-the-brain",
+   "kind": "search_banner",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 222,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/93/f3/c293f33a-64d8-2b38-8ce7-5ce67c42d9da/iPhone_6.7_U0022_Display-screenshot_1.jpg/320x480bb.jpg",
+   "imageUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/93/f3/c293f33a-64d8-2b38-8ce7-5ce67c42d9da/iPhone_6.7_U0022_Display-screenshot_1.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/6d/94/a26d94bf-d778-8e5e-0427-e874e7cabfbc/iPhone_6.7_U0022_Display-screenshot_2.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/9b/28/569b285b-6b8d-8c08-4265-5a7b45e2ac94/iPhone_6.7_U0022_Display-screenshot_3.jpg/320x480bb.jpg"
+   ],
+   "hash": "98972c90220d2bda323297931e28c29db38f296d2d292b2b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#29235d",
+     "pct": 31
+    },
+    {
+     "hex": "#f5f5f5",
+     "pct": 18
+    },
+    {
+     "hex": "#5a2b67",
+     "pct": 9
+    },
+    {
+     "hex": "#15141d",
+     "pct": 8
+    },
+    {
+     "hex": "#685ef2",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-11-28",
    "lastSeenAt": null
   },
   {
@@ -262877,7 +263110,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/2d/8a/b82d8a27-60fa-2be0-fef5-58d7b4f64e83/c-1.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/a1/51/6ca15121-42f7-b2d1-2a01-0a900f553714/c-1.jpg/320x480bb.jpg",
    "hash": "030b1351455d4545",
    "headline": "",
    "colors": [
@@ -262915,7 +263148,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/fa/78/59fa78bd-0876-b882-2471-53f9e8736cff/c-2.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/a1/c9/2ba1c923-e1a6-ec30-7b47-a7d76e2e0ef0/c-2.jpg/320x480bb.jpg",
    "hash": "032307274d2d2123",
    "headline": "",
    "colors": [
@@ -262953,7 +263186,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/6d/bd/f46dbdcc-a8ca-0bfa-593d-06df690b2135/c-3.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/11/16/7d11165d-0b14-8132-6cef-50c73915e450/c-3.jpg/320x480bb.jpg",
    "hash": "3727135145250121",
    "headline": "",
    "colors": [
@@ -262991,7 +263224,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/d9/98/bfd998ab-e0fc-cc2e-7306-65209c6eecc5/4.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/c4/62/41c4629b-7ed3-31f7-22fb-13262ec212d3/4.jpg/320x480bb.jpg",
    "hash": "23330b2931313133",
    "headline": "",
    "colors": [
@@ -263029,7 +263262,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/16/7f/39167f07-627b-b93d-acce-dd591cb5adbb/5.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/7a/cc/017acc39-236f-f3d9-585d-840a909a849f/5.jpg/320x480bb.jpg",
    "hash": "1d1b270313234d69",
    "headline": "",
    "colors": [
@@ -263067,7 +263300,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/57/f6/3f57f69e-8c46-61a5-29aa-adf51b0f2902/6.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/27/7a/6e277ac3-430c-9faf-82b3-c70c328bbbb0/6.jpg/320x480bb.jpg",
    "hash": "330135454d6d4d6d",
    "headline": "",
    "colors": [
@@ -263105,11 +263338,11 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/2d/8a/b82d8a27-60fa-2be0-fef5-58d7b4f64e83/c-1.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/a1/51/6ca15121-42f7-b2d1-2a01-0a900f553714/c-1.jpg/320x480bb.jpg",
    "imageUrls": [
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/2d/8a/b82d8a27-60fa-2be0-fef5-58d7b4f64e83/c-1.jpg/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/fa/78/59fa78bd-0876-b882-2471-53f9e8736cff/c-2.jpg/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/6d/bd/f46dbdcc-a8ca-0bfa-593d-06df690b2135/c-3.jpg/320x480bb.jpg"
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/a1/51/6ca15121-42f7-b2d1-2a01-0a900f553714/c-1.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/a1/c9/2ba1c923-e1a6-ec30-7b47-a7d76e2e0ef0/c-2.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/11/16/7d11165d-0b14-8132-6cef-50c73915e450/c-3.jpg/320x480bb.jpg"
    ],
    "hash": "030b1351455d4545032307274d2d21233727135145250121",
    "headline": "",
@@ -324393,7 +324626,7 @@
    "orientation": "landscape",
    "width": 3840,
    "height": 1646,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/bc/59/be/bc59be5d-efd5-c899-f892-1bce97952d13/rvop_1ee42ff4_8556469740d749a78e320b270e0b59ec_KEY_FRAME_OUTPUT_5038.png/1920x823sr.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/dd/6c/6b/dd6c6b19-9247-8791-f5d7-4e06bddd144f/rvop_d10e716c_1140c6dacf1042dfbbc575ab80a92957_KEY_FRAME_OUTPUT_5038.png/1920x823sr.jpg",
    "hash": "81565f1d987a78f4",
    "headline": "",
    "colors": [
@@ -373427,7 +373660,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "6745274862-dealseek-coupons-discounts-screenshot-v1-1",
@@ -373465,7 +373698,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "6745274862-dealseek-coupons-discounts-screenshot-v1-2",
@@ -373503,7 +373736,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "6745274862-dealseek-coupons-discounts-screenshot-v1-3",
@@ -373541,7 +373774,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "6745274862-dealseek-coupons-discounts-screenshot-v1-4",
@@ -373579,7 +373812,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "6745274862-dealseek-coupons-discounts-screenshot-v1-5",
@@ -373617,7 +373850,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "6745274862-dealseek-coupons-discounts-screenshot-v1-6",
@@ -373655,7 +373888,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "6745274862-dealseek-coupons-discounts-screenshot-v1-7",
@@ -373693,6 +373926,310 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-11-28"
+  },
+  {
+   "id": "6745274862-dealseek-coupons-discounts-screenshot-v2-0",
+   "appId": "6745274862-dealseek-coupons-discounts",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/f7/a3/93f7a31d-a7a0-2e13-4042-79b2c612264d/01_1290x2796.jpg/320x480bb.jpg",
+   "hash": "165d3155485b0d37",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#200f09",
+     "pct": 29
+    },
+    {
+     "hex": "#e7e2e5",
+     "pct": 19
+    },
+    {
+     "hex": "#5a240c",
+     "pct": 14
+    },
+    {
+     "hex": "#a59b9b",
+     "pct": 5
+    },
+    {
+     "hex": "#695d5b",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6745274862-dealseek-coupons-discounts-screenshot-v2-1",
+   "appId": "6745274862-dealseek-coupons-discounts",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/44/e8/8444e82a-7bda-6f41-5775-b63227fdc86f/02_1290x2796.jpg/320x480bb.jpg",
+   "hash": "71165c9029491b0f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#1c110c",
+     "pct": 37
+    },
+    {
+     "hex": "#efeeed",
+     "pct": 16
+    },
+    {
+     "hex": "#582711",
+     "pct": 15
+    },
+    {
+     "hex": "#a9a3a3",
+     "pct": 8
+    },
+    {
+     "hex": "#e79167",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6745274862-dealseek-coupons-discounts-screenshot-v2-2",
+   "appId": "6745274862-dealseek-coupons-discounts",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/46/00/a14600a7-b984-2b83-d81f-e16a21846ca0/03_1290x2796.jpg/320x480bb.jpg",
+   "hash": "4c7c13130c096b5f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f0f1f1",
+     "pct": 33
+    },
+    {
+     "hex": "#210f08",
+     "pct": 27
+    },
+    {
+     "hex": "#501f0b",
+     "pct": 8
+    },
+    {
+     "hex": "#635f5c",
+     "pct": 7
+    },
+    {
+     "hex": "#a5a29f",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6745274862-dealseek-coupons-discounts-screenshot-v2-3",
+   "appId": "6745274862-dealseek-coupons-discounts",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/41/77/9d4177a4-3696-5229-d79c-6bbd17f1dc9a/04_1290x2796.jpg/320x480bb.jpg",
+   "hash": "34368687030d9f0f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#1e0e07",
+     "pct": 33
+    },
+    {
+     "hex": "#f1f0f0",
+     "pct": 18
+    },
+    {
+     "hex": "#5a270f",
+     "pct": 14
+    },
+    {
+     "hex": "#ed6616",
+     "pct": 6
+    },
+    {
+     "hex": "#645f5c",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6745274862-dealseek-coupons-discounts-screenshot-v2-4",
+   "appId": "6745274862-dealseek-coupons-discounts",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/92/de/3692de1d-5670-4c03-551b-ec00608804a6/05_1290x2796.jpg/320x480bb.jpg",
+   "hash": "ec31336131513141",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#efeff0",
+     "pct": 58
+    },
+    {
+     "hex": "#1d0f09",
+     "pct": 23
+    },
+    {
+     "hex": "#635e5a",
+     "pct": 6
+    },
+    {
+     "hex": "#a5a2a2",
+     "pct": 4
+    },
+    {
+     "hex": "#562d1a",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6745274862-dealseek-coupons-discounts-screenshot-v2-5",
+   "appId": "6745274862-dealseek-coupons-discounts",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/57/ea/0c57eaab-4122-5aac-4da3-84ac2000bfba/06_1290x2796.jpg/320x480bb.jpg",
+   "hash": "5c36333e266d090d",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#20100a",
+     "pct": 30
+    },
+    {
+     "hex": "#eae7e7",
+     "pct": 22
+    },
+    {
+     "hex": "#a5a09d",
+     "pct": 6
+    },
+    {
+     "hex": "#552a18",
+     "pct": 6
+    },
+    {
+     "hex": "#e39f69",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6745274862-dealseek-coupons-discounts-screenshot-v2-6",
+   "appId": "6745274862-dealseek-coupons-discounts",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/fb/bf/40fbbf23-2f19-4e49-5e83-b4a6a3453292/07_1290x2796.jpg/320x480bb.jpg",
+   "hash": "76460e37332b1b79",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#200e07",
+     "pct": 28
+    },
+    {
+     "hex": "#f5f2f2",
+     "pct": 22
+    },
+    {
+     "hex": "#5a2812",
+     "pct": 6
+    },
+    {
+     "hex": "#a09b9a",
+     "pct": 5
+    },
+    {
+     "hex": "#e1966b",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6745274862-dealseek-coupons-discounts-screenshot-v2-7",
+   "appId": "6745274862-dealseek-coupons-discounts",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/85/28/c6852810-147d-feee-c537-4da3f53f69bd/08_1290x2796.jpg/320x480bb.jpg",
+   "hash": "535633191961731b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#22110a",
+     "pct": 28
+    },
+    {
+     "hex": "#ecebed",
+     "pct": 25
+    },
+    {
+     "hex": "#665e5d",
+     "pct": 10
+    },
+    {
+     "hex": "#552c1c",
+     "pct": 6
+    },
+    {
+     "hex": "#e25c5a",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
    "lastSeenAt": null
   },
   {
@@ -373736,6 +374273,49 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-11-28"
+  },
+  {
+   "id": "6745274862-dealseek-coupons-discounts-search_banner-v2-0",
+   "appId": "6745274862-dealseek-coupons-discounts",
+   "kind": "search_banner",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/f7/a3/93f7a31d-a7a0-2e13-4042-79b2c612264d/01_1290x2796.jpg/320x480bb.jpg",
+   "imageUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/f7/a3/93f7a31d-a7a0-2e13-4042-79b2c612264d/01_1290x2796.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/44/e8/8444e82a-7bda-6f41-5775-b63227fdc86f/02_1290x2796.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/46/00/a14600a7-b984-2b83-d81f-e16a21846ca0/03_1290x2796.jpg/320x480bb.jpg"
+   ],
+   "hash": "165d3155485b0d3771165c9029491b0f4c7c13130c096b5f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#200f09",
+     "pct": 29
+    },
+    {
+     "hex": "#e7e2e5",
+     "pct": 19
+    },
+    {
+     "hex": "#5a240c",
+     "pct": 14
+    },
+    {
+     "hex": "#a59b9b",
+     "pct": 5
+    },
+    {
+     "hex": "#695d5b",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
    "lastSeenAt": null
   },
   {
@@ -377143,6 +377723,44 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-11-28"
+  },
+  {
+   "id": "6746510979-kingdom-rush-battles-td-game-product_header-v2-0",
+   "appId": "6746510979-kingdom-rush-battles-td-game",
+   "kind": "product_header",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 3840,
+   "height": 1646,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/hufDmIM58jfB2_IH-dIdKQ/1920x823sr.jpg",
+   "hash": "0f1f1b11959f1d5f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#195d5e",
+     "pct": 12
+    },
+    {
+     "hex": "#143353",
+     "pct": 8
+    },
+    {
+     "hex": "#589ee1",
+     "pct": 8
+    },
+    {
+     "hex": "#2f67e8",
+     "pct": 4
+    },
+    {
+     "hex": "#63d4f6",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
    "lastSeenAt": null
   },
   {
@@ -405827,7 +406445,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/2e/76/4e2e7689-a5a1-bc6d-3ea6-fdd1e5038399/anon-v2-01.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/64/48/e4644893-b4a7-cc52-c436-7649bbf4ad11/anon-v2-01.png/320x480bb.jpg",
    "hash": "2761baae8ab39333",
    "headline": "",
    "colors": [
@@ -405865,7 +406483,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/ea/6b/03ea6bed-dc22-8196-e9d3-d3bd9e33d1ab/anon-v2-02.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/6d/1a/3f6d1abb-3dd8-bf21-68f5-0fc0d3d343df/anon-v2-02.png/320x480bb.jpg",
    "hash": "3651f8aec8d8c2d0",
    "headline": "",
    "colors": [
@@ -405903,7 +406521,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/fe/7d/50fe7d49-52b4-8fd9-3520-8658a6e1311a/anon-v2-03.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/52/85/f65285c0-45c3-030c-639a-3ee95640a107/anon-v2-03.png/320x480bb.jpg",
    "hash": "3ffcf0ba8ece86d0",
    "headline": "",
    "colors": [
@@ -405941,7 +406559,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/0e/79/240e794a-561e-8705-1e0d-3c6e7b0050ff/iPhone_6.7-05.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/c0/f0/e8c0f00f-fd94-e2f4-7e06-9730a924d050/iPhone_6.7-05.png/320x480bb.jpg",
    "hash": "56e4b89adafafad4",
    "headline": "",
    "colors": [
@@ -405979,7 +406597,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/6a/c6/956ac6ad-c638-9b31-65d2-71811ec16f37/iPhone_6.7-03.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/75/d6/2675d610-68b2-1342-59a7-884af46194dd/iPhone_6.7-03.png/320x480bb.jpg",
    "hash": "1bd6aabab2aaaad4",
    "headline": "",
    "colors": [
@@ -406017,7 +406635,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/5f/35/335f358d-cca0-eccc-9ecb-9cc177d3053f/iPhone_6.7-06.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/8b/59/988b59df-7d16-d2e6-d0b0-4bc995e8a659/iPhone_6.7-06.png/320x480bb.jpg",
    "hash": "3fdce4cebcfa9acc",
    "headline": "",
    "colors": [
@@ -406055,7 +406673,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/da/e9/0adae9c2-b2a2-27d5-dcee-24f1bfb2b073/iPhone_6.7-07.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/ea/9a/95ea9a53-cacc-d1a4-5add-c05b2c5111c0/iPhone_6.7-07.png/320x480bb.jpg",
    "hash": "1bd9f84eacbab2b4",
    "headline": "",
    "colors": [
@@ -406093,7 +406711,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/c6/3d/21c63df3-a838-1ef0-54dd-c71efba1ad3c/iPhone_6.7-08.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/bf/a5/ddbfa570-2243-7e16-87bc-aa829a30d5e0/iPhone_6.7-08.png/320x480bb.jpg",
    "hash": "2dccb28eaeb4b1b2",
    "headline": "",
    "colors": [
@@ -406131,7 +406749,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/6d/7b/a26d7b56-fa7c-2c1a-83d7-371684ae73e2/iPhone_6.7-09.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/83/c2/cd83c2bc-d0ab-290f-71d5-3217a9b6c89b/iPhone_6.7-09.png/320x480bb.jpg",
    "hash": "5fe4d0868ebad6c8",
    "headline": "",
    "colors": [
@@ -406169,7 +406787,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/53/68/08536851-7649-dc4c-c2e8-86ec63aed3a9/iPhone_6.7-10.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/1a/13/521a1316-1ec9-f34e-8c99-97ee87daf54f/iPhone_6.7-10.png/320x480bb.jpg",
    "hash": "1e79f9e6f0f0b2d4",
    "headline": "",
    "colors": [
@@ -406250,11 +406868,11 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/2e/76/4e2e7689-a5a1-bc6d-3ea6-fdd1e5038399/anon-v2-01.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/64/48/e4644893-b4a7-cc52-c436-7649bbf4ad11/anon-v2-01.png/320x480bb.jpg",
    "imageUrls": [
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/2e/76/4e2e7689-a5a1-bc6d-3ea6-fdd1e5038399/anon-v2-01.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/ea/6b/03ea6bed-dc22-8196-e9d3-d3bd9e33d1ab/anon-v2-02.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/fe/7d/50fe7d49-52b4-8fd9-3520-8658a6e1311a/anon-v2-03.png/320x480bb.jpg"
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/64/48/e4644893-b4a7-cc52-c436-7649bbf4ad11/anon-v2-01.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/6d/1a/3f6d1abb-3dd8-bf21-68f5-0fc0d3d343df/anon-v2-02.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/52/85/f65285c0-45c3-030c-639a-3ee95640a107/anon-v2-03.png/320x480bb.jpg"
    ],
    "hash": "2761baae8ab393333651f8aec8d8c2d03ffcf0ba8ece86d0",
    "headline": "",
@@ -458721,6 +459339,44 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-10-29",
+   "lastSeenAt": "2026-11-28"
+  },
+  {
+   "id": "6761426494-panda-zhuyin-product_header-v3-0",
+   "appId": "6761426494-panda-zhuyin",
+   "kind": "product_header",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 3840,
+   "height": 1646,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/76Zop2cXgAXRSZpKICNAJw/1920x823sr.jpg",
+   "hash": "070f0b9e8e281194",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e89188",
+     "pct": 79
+    },
+    {
+     "hex": "#db7c7c",
+     "pct": 8
+    },
+    {
+     "hex": "#df7f80",
+     "pct": 7
+    },
+    {
+     "hex": "#de837d",
+     "pct": 3
+    },
+    {
+     "hex": "#f5e7e4",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-11-28",
    "lastSeenAt": null
   },
   {
@@ -593612,7 +594268,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/b5/72/9fb5721e-b8c1-488a-fdd3-15b7eb73fad6/1.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/7d/4a/bd7d4aaa-d54e-43de-ec0f-19d26c170c55/01_iphone_screen.png/320x480bb.jpg",
    "hash": "0d31332b23232707",
    "headline": "",
    "colors": [
@@ -593650,7 +594306,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/b6/b6/b2b6b6af-ae65-5647-2e9f-53bcc0ac3798/2.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/54/72/725472f3-3e89-9ca4-4f94-33a2ea0f5e91/02_iphone_screen.png/320x480bb.jpg",
    "hash": "8e92332f2b0f2b03",
    "headline": "",
    "colors": [
@@ -593688,7 +594344,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/a0/6f/5aa06f08-42de-0aa8-7a77-b03a95a6e7fb/3.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/d0/12/c9d01219-2c97-1077-fc0f-8f7524359c7d/03_iphone_screen.png/320x480bb.jpg",
    "hash": "0715332b2f2b2b0b",
    "headline": "",
    "colors": [
@@ -593726,7 +594382,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/a9/73/23a97317-0a5f-a95c-e73f-b7e9a294c51c/4.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/95/1b/8b951b1a-226c-84b0-0fa1-ec713f09d847/04_iphone_screen.png/320x480bb.jpg",
    "hash": "4f53332b2b2f2b13",
    "headline": "",
    "colors": [
@@ -593764,7 +594420,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/2c/ec/ea2cec88-1dbe-4c49-855f-12e9f2e787b3/5.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/88/3b/33883b42-6224-e0fc-3dba-1ceaea6ac75f/05_iphone_screen.png/320x480bb.jpg",
    "hash": "0f1333232b173723",
    "headline": "",
    "colors": [
@@ -593802,7 +594458,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/00/bb/6500bbe8-23cc-7510-a05f-262e7740e0b0/6.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/9a/f9/779af91e-757a-16b2-6b38-844184c03e42/06_iphone_screen.png/320x480bb.jpg",
    "hash": "1333700fae94c6d2",
    "headline": "",
    "colors": [
@@ -593840,7 +594496,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/14/8c/8e148c8d-ae5b-b878-5d7b-0f96060ec4d5/7.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/af/51/daaf519e-e2a0-cfeb-ac67-560fffa4a54c/07_iphone_screen.png/320x480bb.jpg",
    "hash": "4d1133332513130b",
    "headline": "",
    "colors": [
@@ -593878,7 +594534,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/22/d8/4e22d82b-77ed-82f6-385f-56c05edc0a50/8.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/10/7f/f1107fd3-c551-3f14-044f-d97cc798bb7d/08_iphone_screen.png/320x480bb.jpg",
    "hash": "2d33332b230b2f0b",
    "headline": "",
    "colors": [
@@ -593916,11 +594572,11 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/b5/72/9fb5721e-b8c1-488a-fdd3-15b7eb73fad6/1.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/7d/4a/bd7d4aaa-d54e-43de-ec0f-19d26c170c55/01_iphone_screen.png/320x480bb.jpg",
    "imageUrls": [
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/b5/72/9fb5721e-b8c1-488a-fdd3-15b7eb73fad6/1.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/b6/b6/b2b6b6af-ae65-5647-2e9f-53bcc0ac3798/2.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/a0/6f/5aa06f08-42de-0aa8-7a77-b03a95a6e7fb/3.png/320x480bb.jpg"
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/7d/4a/bd7d4aaa-d54e-43de-ec0f-19d26c170c55/01_iphone_screen.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/54/72/725472f3-3e89-9ca4-4f94-33a2ea0f5e91/02_iphone_screen.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/d0/12/c9d01219-2c97-1077-fc0f-8f7524359c7d/03_iphone_screen.png/320x480bb.jpg"
    ],
    "hash": "0d31332b232327078e92332f2b0f2b030715332b2f2b2b0b",
    "headline": "",
@@ -1078721,7 +1079377,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "gp-com-opentable-screenshot-v1-1",
@@ -1078759,7 +1079415,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "gp-com-opentable-screenshot-v1-2",
@@ -1078797,7 +1079453,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "gp-com-opentable-screenshot-v1-3",
@@ -1078835,7 +1079491,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "gp-com-opentable-screenshot-v1-4",
@@ -1078873,7 +1079529,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "gp-com-opentable-screenshot-v1-5",
@@ -1078911,7 +1079567,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "gp-com-opentable-screenshot-v1-6",
@@ -1078949,7 +1079605,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "gp-com-opentable-screenshot-v1-7",
@@ -1078987,7 +1079643,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "gp-com-opentable-screenshot-v1-8",
@@ -1079025,7 +1079681,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-11-28"
   },
   {
    "id": "gp-com-opentable-screenshot-v1-9",
@@ -1079063,6 +1079719,386 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-11-28"
+  },
+  {
+   "id": "gp-com-opentable-screenshot-v2-0",
+   "appId": "gp-com-opentable",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2560,
+   "height": 1440,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha6sk4E768j-S7aXM80b0r-jEV3Bz_Ncmw1XuO-iao4shwg3WusiP44p_5Jq6A6SRfqk0ri5LCcEyjWawvkQII8sZ3XFkg=s1280",
+   "hash": "9637279b1bd7953e",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#110707",
+     "pct": 69
+    },
+    {
+     "hex": "#5a1310",
+     "pct": 10
+    },
+    {
+     "hex": "#5b5655",
+     "pct": 7
+    },
+    {
+     "hex": "#9f6b59",
+     "pct": 3
+    },
+    {
+     "hex": "#969392",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-opentable-screenshot-v2-1",
+   "appId": "gp-com-opentable",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2560,
+   "height": 1440,
+   "imageUrl": "https://play-lh.googleusercontent.com/9l_1RjPL4Qp8A5KvP27BpHqkp3i_ONZ4gRPeG4RR5yPDwV7A-iQmBEyW4N84925o47Z9Q1ADzAWvHa9DammF1gw=s1280",
+   "hash": "9686371b0b576303",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f4f2f2",
+     "pct": 43
+    },
+    {
+     "hex": "#0d0a09",
+     "pct": 34
+    },
+    {
+     "hex": "#5f5955",
+     "pct": 4
+    },
+    {
+     "hex": "#a59e9b",
+     "pct": 4
+    },
+    {
+     "hex": "#532d1a",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-opentable-screenshot-v2-2",
+   "appId": "gp-com-opentable",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2560,
+   "height": 1440,
+   "imageUrl": "https://play-lh.googleusercontent.com/XnRzzBMqrKtwHR2r7qZnEDynr7l3cfEfRD96dlPcQpHfwnGbjgnMtl3w988JPRj4IXobfsSK6QkzaleDcfV3AA=s1280",
+   "hash": "8e072b2f07074747",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f4f2f3",
+     "pct": 43
+    },
+    {
+     "hex": "#0c0c0c",
+     "pct": 31
+    },
+    {
+     "hex": "#636263",
+     "pct": 9
+    },
+    {
+     "hex": "#9e9c9b",
+     "pct": 9
+    },
+    {
+     "hex": "#e4a5a6",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-opentable-screenshot-v2-3",
+   "appId": "gp-com-opentable",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2560,
+   "height": 1440,
+   "imageUrl": "https://play-lh.googleusercontent.com/o_5teTgny_64FC058utPf-wtkAwVGZskX4EYACPbYeJrXiqICgiLuIsPDKpS7Sg-L0gI0bQAeSBYwP_OxB-kCA=s1280",
+   "hash": "030e0d130fdad2c3",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0f0f0f",
+     "pct": 37
+    },
+    {
+     "hex": "#f1efed",
+     "pct": 36
+    },
+    {
+     "hex": "#5f5c5a",
+     "pct": 7
+    },
+    {
+     "hex": "#e5d4af",
+     "pct": 5
+    },
+    {
+     "hex": "#dbac9d",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-opentable-screenshot-v2-4",
+   "appId": "gp-com-opentable",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2560,
+   "height": 1440,
+   "imageUrl": "https://play-lh.googleusercontent.com/4KgUkukeuye2moLuM3g7cJ7DBS3u0XxV9ZweZTZiVvcRDedZ_DGtb0QgZtZZvu3jF06_v7b8vw5iRyoAFc_G=s1280",
+   "hash": "860e0b133c2b232f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0f0b0a",
+     "pct": 47
+    },
+    {
+     "hex": "#f2f2f3",
+     "pct": 25
+    },
+    {
+     "hex": "#5b5858",
+     "pct": 7
+    },
+    {
+     "hex": "#a8a39e",
+     "pct": 6
+    },
+    {
+     "hex": "#52301d",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-opentable-screenshot-v2-5",
+   "appId": "gp-com-opentable",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2560,
+   "height": 1440,
+   "imageUrl": "https://play-lh.googleusercontent.com/lE9ipPyh58RkjzAWhNq3jFbiAKrwcHUK4UEC0QVVtzKigHVZF68rZdKQSiqJLdiGebMF_ePA7cPUqxq5cw9fow=s1280",
+   "hash": "8e9e0f6776011375",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0a0807",
+     "pct": 40
+    },
+    {
+     "hex": "#f1eded",
+     "pct": 23
+    },
+    {
+     "hex": "#625f5d",
+     "pct": 7
+    },
+    {
+     "hex": "#9f9d9f",
+     "pct": 6
+    },
+    {
+     "hex": "#967058",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-opentable-screenshot-v2-6",
+   "appId": "gp-com-opentable",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2560,
+   "height": 1440,
+   "imageUrl": "https://play-lh.googleusercontent.com/lU2TjWG3SFagyfd_GEMev-_m32AjH_dRwn12Gv6GkDTg65rq8AHTrIfsvrzPFXraDaBg4Z6hBzCiDU6sH-mhYQ=s1280",
+   "hash": "1b1633234b03453b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f6f6f6",
+     "pct": 47
+    },
+    {
+     "hex": "#0b0908",
+     "pct": 31
+    },
+    {
+     "hex": "#a5a09c",
+     "pct": 6
+    },
+    {
+     "hex": "#572813",
+     "pct": 4
+    },
+    {
+     "hex": "#595755",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-opentable-screenshot-v2-7",
+   "appId": "gp-com-opentable",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2560,
+   "height": 1440,
+   "imageUrl": "https://play-lh.googleusercontent.com/pIGFJN7r5kYwnf8AbCo6vuV9D-fEkNNWiQP0YXBWR77SFcIRwFw7JvUNWt4of5kW0av79-TqwvslOiomctRPkw=s1280",
+   "hash": "33071f234dcc6513",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0e0b0a",
+     "pct": 34
+    },
+    {
+     "hex": "#f6f5f5",
+     "pct": 33
+    },
+    {
+     "hex": "#512b1e",
+     "pct": 7
+    },
+    {
+     "hex": "#a59c98",
+     "pct": 6
+    },
+    {
+     "hex": "#635955",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-opentable-screenshot-v2-8",
+   "appId": "gp-com-opentable",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2880,
+   "height": 1800,
+   "imageUrl": "https://play-lh.googleusercontent.com/yk-6Xx7bN2J4NwmZQVMe89qYJRoQTS-a2wDFBR-l6Moi-PQUWNAyCqZ6VumtnOF7MCQZGvRdBZiHBr0qEDTduSU=s1280",
+   "hash": "96174fcb9f36da07",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#100c0b",
+     "pct": 64
+    },
+    {
+     "hex": "#572a1e",
+     "pct": 9
+    },
+    {
+     "hex": "#635b55",
+     "pct": 7
+    },
+    {
+     "hex": "#97705b",
+     "pct": 4
+    },
+    {
+     "hex": "#a79b91",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-opentable-screenshot-v2-9",
+   "appId": "gp-com-opentable",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 3840,
+   "height": 2400,
+   "imageUrl": "https://play-lh.googleusercontent.com/ZZiqt9fp6JcVQ0V2P7rpCI5bCMnxli2hRRkFOdU63HLXU4SSeIU6VGSmWBDr-5j84gmjOPZjuMULcg0DgBWX=s1280",
+   "hash": "9e865f19330d0931",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f9f8f6",
+     "pct": 48
+    },
+    {
+     "hex": "#0d0a08",
+     "pct": 33
+    },
+    {
+     "hex": "#aea7a3",
+     "pct": 3
+    },
+    {
+     "hex": "#5d5751",
+     "pct": 3
+    },
+    {
+     "hex": "#dcaca7",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-11-28",
    "lastSeenAt": null
   },
   {
