@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T16:52:58.614Z",
+ "updatedAt": "2026-12-29T15:21:38.599Z",
  "apps": [
   {
    "id": "1002043426-lingokids-games-shows",
@@ -1411,11 +1411,11 @@
    "storeId": "1209815023",
    "name": "Speechify – Text to Speech PDF",
    "developer": "Speechify Inc.",
-   "genre": "Productivity",
+   "genre": "Magazines & Newspapers",
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/speechify-text-to-speech-pdf/id1209815023",
    "iconColor": "#2f43fa",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/ff/93/6bff934f-fe65-f09f-575e-956960e4d2fc/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/5c/92/6e5c9278-5476-7d9c-bf34-a75dd760c48e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1212118228-onpitch-vocal-pitch-monitor",
@@ -3095,7 +3095,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/napper-baby-sleep/id1491340863",
    "iconColor": "#22234e",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/83/21/5d8321d8-d9a0-f4de-7411-129bf36dfd1f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/38/5c/1a385c1d-e5ab-319c-3986-96d4653b66cf/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1492055171-expenses-spending-tracker",
@@ -3467,7 +3467,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/au/app/fuelradar-petrol-prices-map/id1522204991",
    "iconColor": "#0606c8",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/fb/6e/befb6ef4-de49-d769-446c-a7101dd679e5/FuelRadar-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/9c/b2/2a9cb28e-3118-4eab-aaf4-acd4ee2de023/FuelRadar-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1522870046-device-monitor2",
@@ -4403,7 +4403,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/collectr-tcg-collector-app/id1603892248",
    "iconColor": "#fefefe",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/6f/60/aa6f60e7-df0f-4eaa-75af-a4cdeb8f0edd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/45/43/43454372-4c39-375f-ea48-58a21bc4276a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1605760107-woolsocks-the-money-app",
@@ -4637,13 +4637,13 @@
    "id": "1625234008-dmv-practice-test-2026-mydmv",
    "store": "app_store",
    "storeId": "1625234008",
-   "name": "DMV Practice Test 2026 myDMV",
+   "name": "DMV Practice Test myDMV 2027",
    "developer": "Kain Suite Pte. Ltd.",
    "genre": "Education",
    "isGame": false,
-   "storeUrl": "https://apps.apple.com/us/app/dmv-practice-test-2026-mydmv/id1625234008",
+   "storeUrl": "https://apps.apple.com/us/app/dmv-practice-test-mydmv-2027/id1625234008",
    "iconColor": "#2e46c4",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/7c/35/017c3574-440a-dfd5-420e-77b8425ca48a/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/74/09/b2740996-e7ed-a52a-676e-d78559a96146/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
   },
   {
    "id": "1625657880-magentatv-tv-streaming",
@@ -5363,7 +5363,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/worktimes-work-hours-tracker/id337769011",
    "iconColor": "#e9121a",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/89/f0/5b89f040-85bc-78eb-b0f7-df1a91631e99/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/2e/d2/052ed299-bf98-dd6f-b44d-cddfb9b24f91/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "338137227-walmart-shopping-savings",
@@ -6347,7 +6347,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/happn-dating-app/id489185828",
    "iconColor": "#100f0a",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/5f/c6/335fc6cc-d95d-eb1d-5fcc-52fc993ea697/AppIcon-Black-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/c3/46/2cc346d7-bec4-4f55-fec4-0dcea5a6a1a1/AppIcon-Black-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "491979466-ani-mots-crossword",
@@ -7031,7 +7031,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/lumosity-brain-training-games/id577232024",
    "iconColor": "#fe9f39",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/3f/d2/ff3fd204-337c-908b-90e7-39ee3227db1c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/a1/f2/13a1f2b3-f20f-bab4-8699-300d6a6c3675/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "577802013-sky-vegas-casino-games",
@@ -7151,7 +7151,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/stock-master-investing-stocks/id591644846",
    "iconColor": "#5ca422",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/0f/25/de0f25b9-191e-583c-1f50-8ae0dab154f6/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/b4/68/deb46844-0893-329d-41e4-bd7cd1e12320/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "595287172-hinge-dating-app-match-date",
@@ -7727,7 +7727,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/wave-ai-note-taker-recorder/id6451491556",
    "iconColor": "#5354f4",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/a4/80/30a480bd-101b-0ace-3759-0e1025a2f184/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/09/48/cd0948eb-ad05-4c00-9f61-2d916bd9a0d7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6452079114-scooter-tools",
@@ -8663,7 +8663,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/setlog-friends-camera/id6587576438",
    "iconColor": "#e9dbe9",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/7b/27/127b2702-551a-349d-53a5-ab986096e54e/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/e3/8c/ece38c62-0ade-00f7-08cf-c932d10102b3/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6596787726-capybara-go",
@@ -9742,8 +9742,8 @@
    "genre": "Shopping",
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/dealseek-coupons-discounts/id6745274862",
-   "iconColor": "#f54c17",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/60/5b/c6605be4-1a0b-2a6d-feed-d9606e4ae827/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconColor": "#fa5805",
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/0e/92/ba0e924e-4b3f-d8c2-976a-6c9daf0f243d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6745523708-camoag",
@@ -9827,7 +9827,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/harvee-watch-stress-monitor/id6746194884",
    "iconColor": "#fcfbfa",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/e2/ae/f7e2aedd-fa9d-bdb1-a9f2-9d4c5d473001/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/99/ba/2499bac0-77cf-287c-47ea-9c3785cc6b37/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6746379980-sprinter",
@@ -10415,7 +10415,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741",
    "iconColor": "#ff89d5",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/23/10/8c2310d3-525e-eb9e-078d-133eb2ba93cc/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/0f/85/2f0f851a-9a3a-273c-98fb-e62f402247a6/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6753882010-astro-cartography",
@@ -10559,7 +10559,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/litbuy/id6754669130",
    "iconColor": "#ffd900",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/5d/28/5a5d281f-463e-9feb-61d8-440450f4d13b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/38/4a/36384a41-8f55-8980-f1f7-ce0fb4816fe8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6754852443-us-election-simulator",
@@ -10871,7 +10871,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/nomad-tracker-schengen-183/id6756324053",
    "iconColor": "#020202",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/3f/52/893f5239-969c-c9fa-06fe-ce8411c2a384/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/c3/19/b5c31961-f69b-a55f-1d48-03722d630c9a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6756404248-sam-tennis-classement-stats",
@@ -11099,7 +11099,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/matchday-soccer-card-game/id6757609398",
    "iconColor": "#eff6ec",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/ad/37/15ad371b-f323-3d2d-5066-c3e587c5caef/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/66/8c/ec668c44-c662-7581-182f-36f70a5f6946/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6757651917-dreamal-dream-interpretation",
@@ -11231,7 +11231,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/bellysafe-worry-free-eating/id6758073678",
    "iconColor": "#f6ecff",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/f9/b0/a7f9b0f4-8045-7e31-e437-a58ddccfd8a7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/0c/9a/7f0c9a91-5529-7751-91bd-0fd5c85e7a8b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6758107967-morta-s-blade",
@@ -11267,7 +11267,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/aurora-lens-the-aurora-camera/id6758559780",
    "iconColor": "#181928",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/18/35/df18359f-c4df-3552-99f0-0194a543b4ed/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/74/03/06740384-7b05-ee20-3da6-f8f67f70e724/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6758561719-discounttrolley-grocery-prices",
@@ -11399,7 +11399,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/cocktails-by-steve/id6759520123",
    "iconColor": "#2b2e41",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/6e/58/266e5899-2ef7-8e54-1cd3-a1fde986fa72/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/57/88/ad578850-6e4b-ea14-95aa-35ff559e2371/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6759520295-election-explorer-2026-map",
@@ -11675,7 +11675,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/bidstitch-vintage-scanner/id6760296578",
    "iconColor": "#040404",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/51/ac/9451ac3e-05aa-7852-ff79-911e9a366190/app_icon_bidstitch-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/59/69/065969cf-afd9-c1c6-cc7d-059096493550/app_icon_bidstitch-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6760413552-video-to-timelapse-converter",
@@ -12083,7 +12083,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/stamp-solitaire-card-matching/id6761845923",
    "iconColor": "#04a746",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/a3/48/1ea34887-968a-9645-1f3a-acefb95f0c1a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/f2/33/61f23312-072a-53f2-8143-411255cb5f33/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6761864604-facebook-creator-studio",
@@ -12155,7 +12155,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/talko-learn-english-with-ai/id6762030901",
    "iconColor": "#417aff",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/2f/3d/522f3d66-b5db-79b4-9fe8-28c6de88c315/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/6f/ce/9e6fce45-9e62-b38e-35ba-5f9aad3b92e8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6762127312-beszel-dashboard",
@@ -12671,7 +12671,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/cutai-ai-video-editor/id6775648274",
    "iconColor": "#2298ee",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/77/36/ce773609-a6ba-7781-e0b1-e24644382f16/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/a6/1a/8ca61a16-fcf2-49eb-9573-2451da7aa422/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6775727338-metal-slug-rush",
@@ -12755,7 +12755,7 @@
    "isGame": true,
    "storeUrl": "https://apps.apple.com/us/app/driftbound-idle-space-rpg/id6777715397",
    "iconColor": "#0b0e18",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/25/5f/bd255fab-3ed6-e98d-2834-696d3e5dfb1f/AppIcon-1x_U007ephone-0-11-0-85-220-0.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/95/f6/4c95f6c5-c0bd-fb6a-b96c-4356d9c11623/AppIcon-1x_U007ephone-0-11-0-85-220-0.png/512x512bb.jpg"
   },
   {
    "id": "6777863511-arrow-block-3d-tap-maze-pro",
@@ -12923,7 +12923,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/afizzy-ai-interactive-stories/id6780423105",
    "iconColor": "#08060b",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/a9/07/93a907fa-d54a-791d-3c3a-b3b97100410f/affinyAppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/af/c1/b1afc13c-5670-af2f-7ab8-dbe8e085f696/affinyAppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6780554627-ranking-the-friends-party-game",
@@ -13163,7 +13163,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/smarttrack-golf/id6786980696",
    "iconColor": "#123c30",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/2b/7f/322b7f4e-e9c4-ea43-2c81-13755f7dd476/AppIcon-prd-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/74/a1/c174a150-bf4b-a5fb-3c46-7600f00bcb0a/AppIcon-prd-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6787198381-wristtales",
@@ -13703,7 +13703,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/hoverpoint-drone-no-fly-zones/id6798033658",
    "iconColor": "#fcfdfd",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/cd/44/a7cd4491-7d60-34ac-22e8-126ae384c4f2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/0e/f7/710ef7ca-149f-34cd-d84a-c1ea707b42bc/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6798603090-destiny-fc-soccer-career",
@@ -16187,7 +16187,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/lineleap/id960804043",
    "iconColor": "#0782fe",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/0b/31/b20b3156-e469-13ac-dfad-89f12e467bc3/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/ff/48/61ff48e4-d3a0-7f81-6638-0792e0156d4b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "961390574-carrot-weather-alerts-radar",
@@ -16487,7 +16487,7 @@
    "isGame": false,
    "storeUrl": "https://apps.apple.com/us/app/spark-mail-ai-email-assistant/id997102246",
    "iconColor": "#198dfa",
-   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/a7/a8/b2a7a819-bf5a-2261-43a9-fb4114bcc491/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
+   "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/52/59/6552590b-64c9-b89d-76a4-90c4fe82472a/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
   },
   {
    "id": "gp-ae-gov-mol",
@@ -16559,7 +16559,7 @@
    "isGame": false,
    "storeUrl": "https://play.google.com/store/apps/details?id=ai.interior.design.home.renovation.app",
    "iconColor": "#ad9b8d",
-   "iconUrl": "https://play-lh.googleusercontent.com/6QhdQwcIoJjtbRsPr-Rm2LyrGlM-gJPJxqBqUzY5qTMPHIyP768BhI6pNt6mXTf2ax-4Hti3VPxd5iQC4CDGzA=s512"
+   "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbpnl59y50DQ3sUq3ldmeqs88QrEFzsY4fbAUF6Mnl5BOMrtjgOEMlefCe1XjZOE9Owq70zwhGIcCFztG1TLyP7mvilZNXR=s512"
   },
   {
    "id": "gp-ai-moises",
@@ -20374,8 +20374,8 @@
    "genre": "Art & Design",
    "isGame": false,
    "storeUrl": "https://play.google.com/store/apps/details?id=com.canva.editor",
-   "iconColor": "#6b2bf5",
-   "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbK9YCboEnSg5GLjbIdhos77XyxlHQlf2zzVaAUnchFH97nlmffciKS3MwmFTVjnsvLS8h1RkVg-hmAQO8wb0itYFHrzlE=s512"
+   "iconColor": "#6a2df5",
+   "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZdaj33YA2y0x4UMwV49HJg0DET4Q8zLHpf7DZc0bVFyzpu6e3I_9k9WXysw1ilzWdUmnlY02X2yrhkJCVf5M3YFRgtRs8=s512"
   },
   {
    "id": "gp-com-cardfeed-video-public",
@@ -23158,8 +23158,8 @@
    "genre": "Video Players & Editors",
    "isGame": false,
    "storeUrl": "https://play.google.com/store/apps/details?id=com.funcamerastudio.videomaker",
-   "iconColor": "#fef9fb",
-   "iconUrl": "https://play-lh.googleusercontent.com/hOjMo6wpFL7vxWqwdK-vzGqPO3U5mLNUqM2RnQITlqcjE6tCT6F3ZNNB7SG7Na9LtH7hol2BqyKFPoKm49Nr=s512"
+   "iconColor": "#fffafc",
+   "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZE5zU0t-9M5NPyhKTuWFB4onkNu-rJLz_YZKjZtkqucRfKxjnhhnx4Ju96mfkZF6z7j4srOD1YutQ9lBuOyIU0zkHEjscZ=s512"
   },
   {
    "id": "gp-com-funcell-pawndon",
@@ -32614,8 +32614,8 @@
    "genre": "Card",
    "isGame": true,
    "storeUrl": "https://play.google.com/store/apps/details?id=com.superplaystudios.disneysolitairedreams",
-   "iconColor": "#fce559",
-   "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbNV5_ZF9nailam7SYYvy6MLRv7YMhWGnDcTlAWaO9bBcwx1qylw7toEt7mUhpQrNKuYjcaNp3uyU7WUOiCSZYJdgHyjHvh=s512"
+   "iconColor": "#fce031",
+   "iconUrl": "https://play-lh.googleusercontent.com/1ZMmMBPnsbmtF-xsDMnQNx-FG0SaRtiRreg2_gqTP6dQGp-O1GmqUR9WbU1uVoNsNl__qTyq_w2WQwhAF1I4KA=s512"
   },
   {
    "id": "gp-com-superwings-jettrun",
@@ -37667,7 +37667,7 @@
    "isGame": false,
    "storeUrl": "https://play.google.com/store/apps/details?id=loseweightapp.loseweightappforwomen.womenworkoutathome",
    "iconColor": "#ef1821",
-   "iconUrl": "https://play-lh.googleusercontent.com/xYrqXj1TTmr7IbysUV8Kfm2fk8gO5ftQEvOFaW8ZtGVMZPwwLyZ8NYrhSvEzDTL9VkXNdyvYpDiP9mumtBsXGA=s512"
+   "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbP06DqH-CRW07CwsVLwCL-jcg5Jiswy4MKC3kGBB_53VkC74xPCZWPFZSqYDKRC9YvF9h7RqT3vLIjHmHlZm-tDQQ7uqcZ=s512"
   },
   {
    "id": "gp-ludo-chess-online-board-game",
@@ -38614,8 +38614,8 @@
    "genre": "Photography",
    "isGame": false,
    "storeUrl": "https://play.google.com/store/apps/details?id=photo.editor.photoeditor.photoeditorpro",
-   "iconColor": "#ee2567",
-   "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbS63HhMheOPEQYq-kvgcsXEFGZ8W4JNhluBnSI9jb_IW0dLDNzv847wB7tC15SdN-PSslQR7ck1CeVF7cFFxwcwwNNLQ=s512"
+   "iconColor": "#f42796",
+   "iconUrl": "https://play-lh.googleusercontent.com/JFcs3h_tcSPwICReL-gp1_Vy2yn87wrSafjQFyuSbzur-B1tGwsHBDb8N3v6RVpUr8mOYHn_SIWeBB1oorB6vw=s512"
   },
   {
    "id": "gp-photocollage-photoeditor-collagemaker",
@@ -171390,6 +171390,44 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-01",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-product_header-v3-0",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "product_header",
+   "storefront": "au",
+   "orientation": "landscape",
+   "width": 3840,
+   "height": 1646,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/rX5QFs-5ANP0N75B2CxPAg/1920x823sr.jpg",
+   "hash": "4d69694d6d696969",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#296fe1",
+     "pct": 49
+    },
+    {
+     "hex": "#eaeeed",
+     "pct": 27
+    },
+    {
+     "hex": "#add3ed",
+     "pct": 5
+    },
+    {
+     "hex": "#5c92e3",
+     "pct": 4
+    },
+    {
+     "hex": "#3b82ee",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -171428,7 +171466,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v1-1",
@@ -171466,7 +171504,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v1-2",
@@ -171504,7 +171542,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v1-3",
@@ -171542,7 +171580,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v1-4",
@@ -171580,7 +171618,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v1-5",
@@ -171618,7 +171656,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v1-6",
@@ -171656,7 +171694,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v1-7",
@@ -171694,7 +171732,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v1-8",
@@ -171732,7 +171770,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v1-9",
@@ -171770,6 +171808,348 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v2-0",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "screenshot",
+   "storefront": "au",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/27/5c/6f275c3d-d849-8c5f-ac47-8cc612ec9424/01-map.jpg/320x480bb.jpg",
+   "hash": "23170d3529694d0d",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e8eee6",
+     "pct": 39
+    },
+    {
+     "hex": "#266fe8",
+     "pct": 25
+    },
+    {
+     "hex": "#a6e3f0",
+     "pct": 13
+    },
+    {
+     "hex": "#5890e4",
+     "pct": 5
+    },
+    {
+     "hex": "#174fb6",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v2-1",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "screenshot",
+   "storefront": "au",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/92/c4/c292c449-82aa-9565-7a29-27933644820d/02-today.jpg/320x480bb.jpg",
+   "hash": "17175d4565454945",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f1f2f4",
+     "pct": 60
+    },
+    {
+     "hex": "#2570ed",
+     "pct": 21
+    },
+    {
+     "hex": "#5d92e5",
+     "pct": 6
+    },
+    {
+     "hex": "#1f58b4",
+     "pct": 5
+    },
+    {
+     "hex": "#a3a9a5",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v2-2",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "screenshot",
+   "storefront": "au",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/35/32/a2353263-d746-1da6-891b-c0d30b8fc456/03-list.jpg/320x480bb.jpg",
+   "hash": "370d4d454d734707",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#eef0ec",
+     "pct": 55
+    },
+    {
+     "hex": "#2470ed",
+     "pct": 19
+    },
+    {
+     "hex": "#5b90e2",
+     "pct": 6
+    },
+    {
+     "hex": "#add8a2",
+     "pct": 4
+    },
+    {
+     "hex": "#c9dfb1",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v2-3",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "screenshot",
+   "storefront": "au",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/04/e9/8504e9f4-fde6-af66-1a55-1444484c67d1/04-alert.jpg/320x480bb.jpg",
+   "hash": "333f554945454d4d",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f3f3f5",
+     "pct": 65
+    },
+    {
+     "hex": "#2570ec",
+     "pct": 20
+    },
+    {
+     "hex": "#5d92e6",
+     "pct": 6
+    },
+    {
+     "hex": "#1a51b6",
+     "pct": 2
+    },
+    {
+     "hex": "#a5b9d8",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v2-4",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "screenshot",
+   "storefront": "au",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/3a/31/d83a3185-f21d-80dc-275d-6cd3602f0f2f/05-trip.jpg/320x480bb.jpg",
+   "hash": "1915453574715145",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f1f3f2",
+     "pct": 32
+    },
+    {
+     "hex": "#c9f0a7",
+     "pct": 22
+    },
+    {
+     "hex": "#2570ec",
+     "pct": 19
+    },
+    {
+     "hex": "#5c91e3",
+     "pct": 7
+    },
+    {
+     "hex": "#b7e09f",
+     "pct": 7
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v2-5",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "screenshot",
+   "storefront": "au",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/b1/d6/0bb1d6cc-a350-b4f1-867a-fb3b3127ecac/06-discounts.jpg/320x480bb.jpg",
+   "hash": "230b454442454141",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#efeff2",
+     "pct": 50
+    },
+    {
+     "hex": "#2570ec",
+     "pct": 20
+    },
+    {
+     "hex": "#2858ae",
+     "pct": 7
+    },
+    {
+     "hex": "#5c90e3",
+     "pct": 7
+    },
+    {
+     "hex": "#516caf",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v2-6",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "screenshot",
+   "storefront": "au",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/1e/1a/0c1e1a0d-9be1-007b-c8a2-46986cc5a631/07-ev.jpg/320x480bb.jpg",
+   "hash": "3715454159554569",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e9eae3",
+     "pct": 51
+    },
+    {
+     "hex": "#2570ec",
+     "pct": 19
+    },
+    {
+     "hex": "#b5dc99",
+     "pct": 7
+    },
+    {
+     "hex": "#5b91e3",
+     "pct": 7
+    },
+    {
+     "hex": "#c9e1b2",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v2-7",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "screenshot",
+   "storefront": "au",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/ca/d1/16cad15a-2b50-cf27-2306-7107ce8813ff/08-station.jpg/320x480bb.jpg",
+   "hash": "33174d5571514545",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#edeeeb",
+     "pct": 60
+    },
+    {
+     "hex": "#2671ed",
+     "pct": 21
+    },
+    {
+     "hex": "#6193df",
+     "pct": 7
+    },
+    {
+     "hex": "#1d55b5",
+     "pct": 3
+    },
+    {
+     "hex": "#a3aaa5",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-screenshot-v2-8",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "screenshot",
+   "storefront": "au",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/3e/11/163e1174-a394-0c86-d237-6ff547c849fe/09-logbook.jpg/320x480bb.jpg",
+   "hash": "860f554175754545",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f5f5f8",
+     "pct": 64
+    },
+    {
+     "hex": "#2571ed",
+     "pct": 22
+    },
+    {
+     "hex": "#5c90e3",
+     "pct": 5
+    },
+    {
+     "hex": "#1b52b5",
+     "pct": 2
+    },
+    {
+     "hex": "#a6aea8",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -171813,6 +172193,49 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "1522204991-fuelradar-petrol-prices-map-search_banner-v2-0",
+   "appId": "1522204991-fuelradar-petrol-prices-map",
+   "kind": "search_banner",
+   "storefront": "au",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/27/5c/6f275c3d-d849-8c5f-ac47-8cc612ec9424/01-map.jpg/320x480bb.jpg",
+   "imageUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/27/5c/6f275c3d-d849-8c5f-ac47-8cc612ec9424/01-map.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/92/c4/c292c449-82aa-9565-7a29-27933644820d/02-today.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/35/32/a2353263-d746-1da6-891b-c0d30b8fc456/03-list.jpg/320x480bb.jpg"
+   ],
+   "hash": "23170d3529694d0d17175d4565454945370d4d454d734707",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e8eee6",
+     "pct": 39
+    },
+    {
+     "hex": "#266fe8",
+     "pct": 25
+    },
+    {
+     "hex": "#a6e3f0",
+     "pct": 13
+    },
+    {
+     "hex": "#5890e4",
+     "pct": 5
+    },
+    {
+     "hex": "#174fb6",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -218576,7 +218999,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v2-1",
@@ -218614,7 +219037,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v2-2",
@@ -218652,7 +219075,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v2-3",
@@ -218690,7 +219113,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v2-4",
@@ -218728,7 +219151,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v2-5",
@@ -218766,7 +219189,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v2-6",
@@ -218804,7 +219227,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v2-7",
@@ -218842,7 +219265,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v2-8",
@@ -218880,7 +219303,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v2-9",
@@ -218918,6 +219341,386 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-11-02",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v3-0",
+   "appId": "1625234008-dmv-practice-test-2026-mydmv",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/13/46/551346dd-d6eb-7a3b-066e-3f2b0d72edc8/1.png/320x480bb.jpg",
+   "hash": "331757332323272f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#111fc6",
+     "pct": 32
+    },
+    {
+     "hex": "#e9eaf5",
+     "pct": 19
+    },
+    {
+     "hex": "#9fa3e1",
+     "pct": 7
+    },
+    {
+     "hex": "#669ae9",
+     "pct": 4
+    },
+    {
+     "hex": "#5e68d7",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v3-1",
+   "appId": "1625234008-dmv-practice-test-2026-mydmv",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/5e/a5/175ea5a9-2085-44f8-32db-27d62c5722cd/Property_1_U003d2.jpg/320x480bb.jpg",
+   "hash": "173333491b2d410f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#1321c6",
+     "pct": 29
+    },
+    {
+     "hex": "#eaefed",
+     "pct": 17
+    },
+    {
+     "hex": "#5563d2",
+     "pct": 6
+    },
+    {
+     "hex": "#1824b3",
+     "pct": 6
+    },
+    {
+     "hex": "#9f9d9c",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v3-2",
+   "appId": "1625234008-dmv-practice-test-2026-mydmv",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/82/3c/63823cde-aaff-3e00-52c7-340f1e532d84/Property_1_U003d3.jpg/320x480bb.jpg",
+   "hash": "574f33332f330f2b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#111fc7",
+     "pct": 39
+    },
+    {
+     "hex": "#f6f7f7",
+     "pct": 38
+    },
+    {
+     "hex": "#5c66dd",
+     "pct": 4
+    },
+    {
+     "hex": "#1b1a17",
+     "pct": 3
+    },
+    {
+     "hex": "#262954",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v3-3",
+   "appId": "1625234008-dmv-practice-test-2026-mydmv",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/17/0c/6d170caf-415c-48fb-2d30-ded3bd1454b2/4.png/320x480bb.jpg",
+   "hash": "27332323031b2333",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#eff0f2",
+     "pct": 41
+    },
+    {
+     "hex": "#101ec6",
+     "pct": 32
+    },
+    {
+     "hex": "#1925b0",
+     "pct": 4
+    },
+    {
+     "hex": "#181715",
+     "pct": 3
+    },
+    {
+     "hex": "#2d3357",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v3-4",
+   "appId": "1625234008-dmv-practice-test-2026-mydmv",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/fa/59/52fa59fa-593f-786c-5c1d-4af72cba1d5c/6.jpg/320x480bb.jpg",
+   "hash": "0f33334945232333",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#edf1f4",
+     "pct": 48
+    },
+    {
+     "hex": "#101ec6",
+     "pct": 32
+    },
+    {
+     "hex": "#1925a9",
+     "pct": 3
+    },
+    {
+     "hex": "#9fa2a4",
+     "pct": 3
+    },
+    {
+     "hex": "#141411",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v3-5",
+   "appId": "1625234008-dmv-practice-test-2026-mydmv",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/39/e9/1239e925-f665-926a-4a32-fc3a004488fc/7.jpg/320x480bb.jpg",
+   "hash": "2f33233351453333",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#101ec6",
+     "pct": 34
+    },
+    {
+     "hex": "#f0f2f3",
+     "pct": 26
+    },
+    {
+     "hex": "#2b374b",
+     "pct": 9
+    },
+    {
+     "hex": "#585e67",
+     "pct": 6
+    },
+    {
+     "hex": "#1c1f21",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v3-6",
+   "appId": "1625234008-dmv-practice-test-2026-mydmv",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/97/0c/c7970cfc-eb0c-13ba-d894-8edd4707cacf/9.png/320x480bb.jpg",
+   "hash": "8e33332b2b232f3b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f7f8f8",
+     "pct": 47
+    },
+    {
+     "hex": "#101ec6",
+     "pct": 35
+    },
+    {
+     "hex": "#1c28ac",
+     "pct": 3
+    },
+    {
+     "hex": "#191816",
+     "pct": 3
+    },
+    {
+     "hex": "#535659",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v3-7",
+   "appId": "1625234008-dmv-practice-test-2026-mydmv",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/82/f9/4582f98d-f9de-ad3c-9ea8-e9e44b80aacd/8.jpg/320x480bb.jpg",
+   "hash": "0733332d3f332f07",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f0f0f2",
+     "pct": 42
+    },
+    {
+     "hex": "#101ec6",
+     "pct": 32
+    },
+    {
+     "hex": "#b0b0b4",
+     "pct": 4
+    },
+    {
+     "hex": "#1a26af",
+     "pct": 4
+    },
+    {
+     "hex": "#242324",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v3-8",
+   "appId": "1625234008-dmv-practice-test-2026-mydmv",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/65/a1/6765a1d7-6b61-1d0c-cda6-301817733474/5.jpg/320x480bb.jpg",
+   "hash": "8e3363452d6b4b09",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#101ec6",
+     "pct": 34
+    },
+    {
+     "hex": "#e3e3e3",
+     "pct": 16
+    },
+    {
+     "hex": "#a3a1a0",
+     "pct": 13
+    },
+    {
+     "hex": "#636467",
+     "pct": 10
+    },
+    {
+     "hex": "#1b1c1c",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "1625234008-dmv-practice-test-2026-mydmv-screenshot-v3-9",
+   "appId": "1625234008-dmv-practice-test-2026-mydmv",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/7b/33/d77b334b-4fd4-dc78-eb69-770882672205/9.jpg/320x480bb.jpg",
+   "hash": "4d332b2d2323233b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f4f5f4",
+     "pct": 40
+    },
+    {
+     "hex": "#101ec6",
+     "pct": 35
+    },
+    {
+     "hex": "#f7e7a8",
+     "pct": 5
+    },
+    {
+     "hex": "#606265",
+     "pct": 3
+    },
+    {
+     "hex": "#1a1916",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -218928,11 +219731,11 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/29/c9/e929c9c7-767c-fdca-29f1-09e6e1c69e0a/Property_1_U003d1.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/13/46/551346dd-d6eb-7a3b-066e-3f2b0d72edc8/1.png/320x480bb.jpg",
    "imageUrls": [
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/29/c9/e929c9c7-767c-fdca-29f1-09e6e1c69e0a/Property_1_U003d1.jpg/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/81/92/ea8192bc-fc68-c8ba-d718-f87b3aefb9d1/Property_1_U003d2.jpg/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/7a/9c/567a9c32-47ae-9a3f-5b67-5f3036f3b163/Property_1_U003d3.jpg/320x480bb.jpg"
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/13/46/551346dd-d6eb-7a3b-066e-3f2b0d72edc8/1.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/5e/a5/175ea5a9-2085-44f8-32db-27d62c5722cd/Property_1_U003d2.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/82/3c/63823cde-aaff-3e00-52c7-340f1e532d84/Property_1_U003d3.jpg/320x480bb.jpg"
    ],
    "hash": "3317573327232f2f173333491b2d410f574f33332f330f2b",
    "headline": "",
@@ -279885,6 +280688,44 @@
    "tags": null,
    "version": 3,
    "firstSeenAt": "2026-12-04",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "469033575-wowcher-shop-vouchers-deals-product_header-v4-0",
+   "appId": "469033575-wowcher-shop-vouchers-deals",
+   "kind": "product_header",
+   "storefront": "gb",
+   "orientation": "landscape",
+   "width": 5244,
+   "height": 2950,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/XOvJgRJNsBoBDG6AS4wfAg/1920x1080UAS.ApGCL01.jpg",
+   "hash": "201069b970e0a048",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#fdfcfd",
+     "pct": 90
+    },
+    {
+     "hex": "#e72a91",
+     "pct": 2
+    },
+    {
+     "hex": "#a49a9c",
+     "pct": 1
+    },
+    {
+     "hex": "#1a1e33",
+     "pct": 1
+    },
+    {
+     "hex": "#d8a6ae",
+     "pct": 1
+    }
+   ],
+   "tags": null,
+   "version": 4,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -420392,6 +421233,44 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-19",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "6745274862-dealseek-coupons-discounts-product_header-v3-0",
+   "appId": "6745274862-dealseek-coupons-discounts",
+   "kind": "product_header",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 3840,
+   "height": 1646,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/AY-whXmNQCZZv_sHGgoBsg/1920x823sr.jpg",
+   "hash": "1818d82e26568dc9",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f95505",
+     "pct": 87
+    },
+    {
+     "hex": "#fff1ea",
+     "pct": 5
+    },
+    {
+     "hex": "#fa985a",
+     "pct": 3
+    },
+    {
+     "hex": "#e69b2b",
+     "pct": 2
+    },
+    {
+     "hex": "#fdd1ab",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -425808,7 +426687,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "6746194884-harvee-watch-stress-monitor-screenshot-v1-1",
@@ -425846,7 +426725,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "6746194884-harvee-watch-stress-monitor-screenshot-v1-2",
@@ -425884,7 +426763,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "6746194884-harvee-watch-stress-monitor-screenshot-v1-3",
@@ -425918,7 +426797,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "6746194884-harvee-watch-stress-monitor-screenshot-v1-4",
@@ -425956,7 +426835,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "6746194884-harvee-watch-stress-monitor-screenshot-v1-5",
@@ -425994,7 +426873,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "6746194884-harvee-watch-stress-monitor-screenshot-v1-6",
@@ -426032,7 +426911,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "6746194884-harvee-watch-stress-monitor-screenshot-v1-7",
@@ -426066,6 +426945,306 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "6746194884-harvee-watch-stress-monitor-screenshot-v2-0",
+   "appId": "6746194884-harvee-watch-stress-monitor",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/12/27/ca1227f3-745f-b22c-204d-007c932cef68/v3.4-ios-english-01.jpg/320x480bb.jpg",
+   "hash": "633343b199a94d55",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#16959e",
+     "pct": 16
+    },
+    {
+     "hex": "#25270b",
+     "pct": 16
+    },
+    {
+     "hex": "#0e6167",
+     "pct": 13
+    },
+    {
+     "hex": "#599fa0",
+     "pct": 7
+    },
+    {
+     "hex": "#06788a",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6746194884-harvee-watch-stress-monitor-screenshot-v2-1",
+   "appId": "6746194884-harvee-watch-stress-monitor",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/01/46/a301465e-f66b-b260-7d9e-0ed0c12835fd/v3.4-ios-english-02.jpg/320x480bb.jpg",
+   "hash": "73170f8ba30b2f23",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#efeeee",
+     "pct": 33
+    },
+    {
+     "hex": "#0a5c65",
+     "pct": 10
+    },
+    {
+     "hex": "#26240e",
+     "pct": 9
+    },
+    {
+     "hex": "#11949c",
+     "pct": 8
+    },
+    {
+     "hex": "#a8a19e",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6746194884-harvee-watch-stress-monitor-screenshot-v2-2",
+   "appId": "6746194884-harvee-watch-stress-monitor",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/d2/c2/61d2c228-9cd7-659f-3b8f-4acccec2303e/v3.4-ios-english-03.jpg/320x480bb.jpg",
+   "hash": "f52d192711111111",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f7f8f8",
+     "pct": 40
+    },
+    {
+     "hex": "#181705",
+     "pct": 17
+    },
+    {
+     "hex": "#036471",
+     "pct": 11
+    },
+    {
+     "hex": "#1c8d97",
+     "pct": 7
+    },
+    {
+     "hex": "#5b9da4",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6746194884-harvee-watch-stress-monitor-screenshot-v2-3",
+   "appId": "6746194884-harvee-watch-stress-monitor",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/27/8e/1f278eea-50cb-f5b7-7c1e-ad990045c9b8/v3.4-ios-english-04.jpg/320x480bb.jpg",
+   "hash": "e4f033c1c909f0b0",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f6f4ef",
+     "pct": 94
+    },
+    {
+     "hex": "#a9aaad",
+     "pct": 3
+    },
+    {
+     "hex": "#aacaf3",
+     "pct": 1
+    },
+    {
+     "hex": "#9abbe8",
+     "pct": 1
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6746194884-harvee-watch-stress-monitor-screenshot-v2-4",
+   "appId": "6746194884-harvee-watch-stress-monitor",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/3d/83/b13d83a5-5da3-e072-7e24-70cc50fb258b/v3.4-ios-english-05.jpg/320x480bb.jpg",
+   "hash": "aeb2e1f03c7c68c9",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f9f7f7",
+     "pct": 46
+    },
+    {
+     "hex": "#eb9464",
+     "pct": 12
+    },
+    {
+     "hex": "#e26d54",
+     "pct": 9
+    },
+    {
+     "hex": "#eea895",
+     "pct": 8
+    },
+    {
+     "hex": "#a0665c",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6746194884-harvee-watch-stress-monitor-screenshot-v2-5",
+   "appId": "6746194884-harvee-watch-stress-monitor",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/d3/c8/9bd3c8d6-f6be-9837-c697-4e258a9e074a/v3.4-ios-english-06.jpg/320x480bb.jpg",
+   "hash": "d29a48c4c2cb7168",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f3f1e9",
+     "pct": 82
+    },
+    {
+     "hex": "#13161a",
+     "pct": 6
+    },
+    {
+     "hex": "#dee5ba",
+     "pct": 4
+    },
+    {
+     "hex": "#a3a4a5",
+     "pct": 3
+    },
+    {
+     "hex": "#616368",
+     "pct": 1
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6746194884-harvee-watch-stress-monitor-screenshot-v2-6",
+   "appId": "6746194884-harvee-watch-stress-monitor",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/c2/89/e2c2893c-194d-fb74-d839-d988ade82766/v3.4-ios-english-07.jpg/320x480bb.jpg",
+   "hash": "b2cc86c2a2aa82d2",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f6f5f2",
+     "pct": 83
+    },
+    {
+     "hex": "#a4a5a7",
+     "pct": 6
+    },
+    {
+     "hex": "#dae3af",
+     "pct": 3
+    },
+    {
+     "hex": "#60626a",
+     "pct": 2
+    },
+    {
+     "hex": "#272d3a",
+     "pct": 1
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "6746194884-harvee-watch-stress-monitor-screenshot-v2-7",
+   "appId": "6746194884-harvee-watch-stress-monitor",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/c1/03/c4c1035b-a6c3-740e-df7d-425b312efeaf/v3.4-ios-english-08.jpg/320x480bb.jpg",
+   "hash": "e8e8c1c1cd787932",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f4f3ec",
+     "pct": 89
+    },
+    {
+     "hex": "#a3a4a8",
+     "pct": 3
+    },
+    {
+     "hex": "#d1d367",
+     "pct": 3
+    },
+    {
+     "hex": "#aeb34a",
+     "pct": 2
+    },
+    {
+     "hex": "#e5e49b",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -426109,6 +427288,49 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "6746194884-harvee-watch-stress-monitor-search_banner-v2-0",
+   "appId": "6746194884-harvee-watch-stress-monitor",
+   "kind": "search_banner",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 221,
+   "height": 480,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/12/27/ca1227f3-745f-b22c-204d-007c932cef68/v3.4-ios-english-01.jpg/320x480bb.jpg",
+   "imageUrls": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/12/27/ca1227f3-745f-b22c-204d-007c932cef68/v3.4-ios-english-01.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/01/46/a301465e-f66b-b260-7d9e-0ed0c12835fd/v3.4-ios-english-02.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/d2/c2/61d2c228-9cd7-659f-3b8f-4acccec2303e/v3.4-ios-english-03.jpg/320x480bb.jpg"
+   ],
+   "hash": "633343b199a94d5573170f8ba30b2f23f52d192711111111",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#16959e",
+     "pct": 16
+    },
+    {
+     "hex": "#25270b",
+     "pct": 16
+    },
+    {
+     "hex": "#0e6167",
+     "pct": 13
+    },
+    {
+     "hex": "#599fa0",
+     "pct": 7
+    },
+    {
+     "hex": "#06788a",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -462131,7 +463353,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/42/5a/5c425a3d-e8e8-45d3-225c-f8956f941026/IOS_Iphone_01__U5ba3_U4f20_U8bed.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/f2/88/03f2885f-8b1c-7013-6401-ffc27c3daa7b/IOS_Iphone_01__U5ba3_U4f20_U8bed.jpg/320x480bb.jpg",
    "hash": "92f0f0b9b2c84c4f",
    "headline": "",
    "colors": [
@@ -462169,7 +463391,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/a0/1b/bea01b97-6bc7-ce9e-ad8a-fd47a91286da/IOS_Iphone_02__U6d3b_U8dc3_U793e_U7fa4.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/6e/cb/e16ecbfa-dcfd-1b72-7002-113e3ca84747/IOS_Iphone_02__U6d3b_U8dc3_U793e_U7fa4.jpg/320x480bb.jpg",
    "hash": "92f8f0c2c4c4cc90",
    "headline": "",
    "colors": [
@@ -462207,7 +463429,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/bf/45/f8bf450d-babc-96e4-2b89-971225d3b33f/IOS_Iphone_03__U822a_U7ebf_U4e30_U5bcc.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/74/10/5a74101e-1514-2125-9124-f8fbfafc4f61/IOS_Iphone_03__U822a_U7ebf_U4e30_U5bcc.jpg/320x480bb.jpg",
    "hash": "d0c833317971717e",
    "headline": "",
    "colors": [
@@ -462245,7 +463467,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/09/c3/9f09c3bb-ae82-3aa9-7352-3a8cddac6584/IOS_Iphone_04__U514d_U8d39_U4ed3_U50a8.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/92/95/fb9295e1-b37b-4924-28db-b2c3c8bb0c1f/IOS_Iphone_04__U514d_U8d39_U4ed3_U50a8.jpg/320x480bb.jpg",
    "hash": "d0dc474486c64e86",
    "headline": "",
    "colors": [
@@ -462283,7 +463505,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/ef/56/2fef56eb-066a-fa74-859b-ead68b0e555a/IOS_Iphone_05__U4f18_U60e0_U5238.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/ac/98/f0ac9880-158f-cc0c-e5ad-3c8bcfb2b4c5/IOS_Iphone_05__U4f18_U60e0_U5238.jpg/320x480bb.jpg",
    "hash": "d2f2344643818646",
    "headline": "",
    "colors": [
@@ -462321,7 +463543,7 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/87/5c/cc875cae-cc1e-c986-540e-34478b9bce7a/IOS_Iphone_06__U6536_U94f6_U53f0.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/4b/d0/594bd05d-6687-3660-d1b6-b8206e7c4a9f/IOS_Iphone_06__U6536_U94f6_U53f0.jpg/320x480bb.jpg",
    "hash": "d2f862438382898f",
    "headline": "",
    "colors": [
@@ -462402,11 +463624,11 @@
    "orientation": "portrait",
    "width": 222,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/42/5a/5c425a3d-e8e8-45d3-225c-f8956f941026/IOS_Iphone_01__U5ba3_U4f20_U8bed.jpg/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/f2/88/03f2885f-8b1c-7013-6401-ffc27c3daa7b/IOS_Iphone_01__U5ba3_U4f20_U8bed.jpg/320x480bb.jpg",
    "imageUrls": [
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/42/5a/5c425a3d-e8e8-45d3-225c-f8956f941026/IOS_Iphone_01__U5ba3_U4f20_U8bed.jpg/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/a0/1b/bea01b97-6bc7-ce9e-ad8a-fd47a91286da/IOS_Iphone_02__U6d3b_U8dc3_U793e_U7fa4.jpg/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/bf/45/f8bf450d-babc-96e4-2b89-971225d3b33f/IOS_Iphone_03__U822a_U7ebf_U4e30_U5bcc.jpg/320x480bb.jpg"
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/f2/88/03f2885f-8b1c-7013-6401-ffc27c3daa7b/IOS_Iphone_01__U5ba3_U4f20_U8bed.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/6e/cb/e16ecbfa-dcfd-1b72-7002-113e3ca84747/IOS_Iphone_02__U6d3b_U8dc3_U793e_U7fa4.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/74/10/5a74101e-1514-2125-9124-f8fbfafc4f61/IOS_Iphone_03__U822a_U7ebf_U4e30_U5bcc.jpg/320x480bb.jpg"
    ],
    "hash": "92f0f0b9b2c84c4f92f8f0c2c4c4cc90d0c833317971717e",
    "headline": "",
@@ -587611,7 +588833,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/f6/23/0ef623fc-983d-b52d-5365-2debbd393970/en_1.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/10/71/44107158-c435-4f11-fc75-bc265d4477c3/en_1.png/320x480bb.jpg",
    "hash": "4533331e86caca86",
    "headline": "",
    "colors": [
@@ -587649,7 +588871,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/f6/fe/5ef6fe39-6da7-f043-8653-0417223cb728/en_2.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/07/90/500790b2-2896-a786-76ae-9490d335c660/en_2.png/320x480bb.jpg",
    "hash": "1513332b13d02b8b",
    "headline": "",
    "colors": [
@@ -587687,7 +588909,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/6a/db/0b6adbf3-5298-c007-ee5b-89a859e48262/en_3.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/90/81/939081b2-3674-0048-28d6-a3644c827691/en_3.png/320x480bb.jpg",
    "hash": "2d6df0de92caced4",
    "headline": "",
    "colors": [
@@ -587725,7 +588947,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/ae/08/7dae081f-0533-2f21-6a22-50ddc0e5d748/en_4.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/25/06/de250675-9198-0bf4-1b33-9c9bc5ca6f14/en_4.png/320x480bb.jpg",
    "hash": "0f131333233323ab",
    "headline": "",
    "colors": [
@@ -587763,7 +588985,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/b3/68/ecb3680f-82dc-cc9b-2695-32efa7d5905a/en_5.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/4c/4c/4f4c4cac-622c-f744-37fb-14d6de1f751f/en_5.png/320x480bb.jpg",
    "hash": "4d13336b23232bab",
    "headline": "",
    "colors": [
@@ -587801,7 +589023,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/5f/64/d95f64f7-d867-e444-4b50-594e0ca12edb/en_6.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/09/c3/d309c385-6dc6-a081-2fe4-7b2f8c0c44e4/en_6.png/320x480bb.jpg",
    "hash": "0733331386cadcde",
    "headline": "",
    "colors": [
@@ -587839,7 +589061,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/40/b5/0f40b533-d13f-723e-0c6f-05ad079909a4/en_7.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/59/41/d5594145-2556-c7f8-37b7-25f337267211/en_7.png/320x480bb.jpg",
    "hash": "9613330b0b0b27a7",
    "headline": "",
    "colors": [
@@ -587920,11 +589142,11 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/f6/23/0ef623fc-983d-b52d-5365-2debbd393970/en_1.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/10/71/44107158-c435-4f11-fc75-bc265d4477c3/en_1.png/320x480bb.jpg",
    "imageUrls": [
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/f6/23/0ef623fc-983d-b52d-5365-2debbd393970/en_1.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/f6/fe/5ef6fe39-6da7-f043-8653-0417223cb728/en_2.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/6a/db/0b6adbf3-5298-c007-ee5b-89a859e48262/en_3.png/320x480bb.jpg"
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/10/71/44107158-c435-4f11-fc75-bc265d4477c3/en_1.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/07/90/500790b2-2896-a786-76ae-9490d335c660/en_2.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/90/81/939081b2-3674-0048-28d6-a3644c827691/en_3.png/320x480bb.jpg"
    ],
    "hash": "4533331e86caca861513332b13d02b8b2d6df0de92caced4",
    "headline": "",
@@ -591959,6 +593181,44 @@
    "tags": null,
    "version": 3,
    "firstSeenAt": "2026-12-19",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "6788678207-bifor-gry-na-impreze-product_header-v4-0",
+   "appId": "6788678207-bifor-gry-na-impreze",
+   "kind": "product_header",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 3840,
+   "height": 1646,
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/uB8zH0Kned7r2S736UeNzg/1920x823sr.jpg",
+   "hash": "7bda8e969696d045",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#22142e",
+     "pct": 58
+    },
+    {
+     "hex": "#282450",
+     "pct": 14
+    },
+    {
+     "hex": "#4a242e",
+     "pct": 9
+    },
+    {
+     "hex": "#47324e",
+     "pct": 3
+    },
+    {
+     "hex": "#e6e4ea",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 4,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -612895,7 +614155,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/00/7e/4e007ea3-e80b-721a-95ea-82899e0199f7/iPhones_6.9-01.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/f5/ef/c9f5ef75-6905-f115-d0f6-ecf9084a500b/iPhones_6.9-01.png/320x480bb.jpg",
    "hash": "8ecc9313232b2b2b",
    "headline": "",
    "colors": [
@@ -612933,7 +614193,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/7e/af/5a7eaf5b-14ce-e06b-8676-438fb3ef59b2/iPhones_6.9-02.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/0b/4b/f10b4b76-0d84-6f2d-1784-72a0ad0953a9/iPhones_6.9-02.png/320x480bb.jpg",
    "hash": "1b1bf2a32333134c",
    "headline": "",
    "colors": [
@@ -612971,7 +614231,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/00/95/7e009519-edf2-cdea-aa83-9bce87ca16a1/iPhones_6.9-03.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/3a/ba/733abaad-5436-8892-8090-4987c88c72e9/iPhones_6.9-03.png/320x480bb.jpg",
    "hash": "235a332795984840",
    "headline": "",
    "colors": [
@@ -613009,7 +614269,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/99/1f/80991fec-9319-633f-fd87-1ac1ff614154/iPhones_6.9-04.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/5f/23/7d5f2377-bba8-7ad3-e6e9-2cb4224f4b37/iPhones_6.9-04.png/320x480bb.jpg",
    "hash": "0fc41b8becaccdc9",
    "headline": "",
    "colors": [
@@ -613047,7 +614307,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/18/58/021858b4-782b-6132-9715-77dd2d4f76eb/iPhones_6.9-05.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/b4/4b/deb44be9-5e44-348c-fb9f-c2aa37089bfa/iPhones_6.9-05.png/320x480bb.jpg",
    "hash": "3b96333121210707",
    "headline": "",
    "colors": [
@@ -613085,7 +614345,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/8f/3f/9a8f3f51-8762-f987-d740-cb49e6664242/iPhones_6.9-06.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/08/58/9408585a-aa4a-1c81-ecb8-ba7439edccbc/iPhones_6.9-06.png/320x480bb.jpg",
    "hash": "0f1633232323231b",
    "headline": "",
    "colors": [
@@ -613123,7 +614383,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/0a/26/210a266e-117b-2442-fd3d-64750dfdcba5/iPhones_6.9-07.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/c2/25/2dc225cc-aaf8-a2cc-5937-cca2ec1c3e9a/iPhones_6.9-07.png/320x480bb.jpg",
    "hash": "2d0b13033313131b",
    "headline": "",
    "colors": [
@@ -613161,7 +614421,7 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/bf/5b/10bf5b45-8c58-293f-9022-e3bcc3d41e3d/iPhones_6.9-08.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/c0/f5/bdc0f51d-150f-87bf-deb7-437b9a41a2ad/iPhones_6.9-08.png/320x480bb.jpg",
    "hash": "232f1f46131b1b0b",
    "headline": "",
    "colors": [
@@ -613199,11 +614459,11 @@
    "orientation": "portrait",
    "width": 221,
    "height": 480,
-   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/00/7e/4e007ea3-e80b-721a-95ea-82899e0199f7/iPhones_6.9-01.png/320x480bb.jpg",
+   "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/f5/ef/c9f5ef75-6905-f115-d0f6-ecf9084a500b/iPhones_6.9-01.png/320x480bb.jpg",
    "imageUrls": [
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/00/7e/4e007ea3-e80b-721a-95ea-82899e0199f7/iPhones_6.9-01.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/7e/af/5a7eaf5b-14ce-e06b-8676-438fb3ef59b2/iPhones_6.9-02.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/00/95/7e009519-edf2-cdea-aa83-9bce87ca16a1/iPhones_6.9-03.png/320x480bb.jpg"
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/f5/ef/c9f5ef75-6905-f115-d0f6-ecf9084a500b/iPhones_6.9-01.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/0b/4b/f10b4b76-0d84-6f2d-1784-72a0ad0953a9/iPhones_6.9-02.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/3a/ba/733abaad-5436-8892-8090-4987c88c72e9/iPhones_6.9-03.png/320x480bb.jpg"
    ],
    "hash": "8ecc9313232b2b2b1b1bf2a32333134c235a332795984840",
    "headline": "",
@@ -747088,6 +748348,44 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-product_header-v2-0",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "product_header",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 500,
+   "height": 1024,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYNxek7MI9vu66CNotg4KTUvts1Vts9Z16EFBc59sQLcANf3L8HTSVevpDzYgg1hIs0dmGRX2TEdwXx_9syacibikjfd34=s1024",
+   "hash": "1714ae8ecc84074c",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0c2654",
+     "pct": 27
+    },
+    {
+     "hex": "#0f1729",
+     "pct": 21
+    },
+    {
+     "hex": "#5c1610",
+     "pct": 12
+    },
+    {
+     "hex": "#5f5e62",
+     "pct": 6
+    },
+    {
+     "hex": "#9a6c5c",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -747126,7 +748424,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-ai-video-generator-text-video-screenshot-v1-1",
@@ -747164,7 +748462,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-ai-video-generator-text-video-screenshot-v1-2",
@@ -747202,7 +748500,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-ai-video-generator-text-video-screenshot-v1-3",
@@ -747240,7 +748538,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-ai-video-generator-text-video-screenshot-v1-4",
@@ -747278,7 +748576,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-ai-video-generator-text-video-screenshot-v1-5",
@@ -747316,7 +748614,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-ai-video-generator-text-video-screenshot-v1-6",
@@ -747354,7 +748652,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-ai-video-generator-text-video-screenshot-v1-7",
@@ -747392,7 +748690,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-ai-video-generator-text-video-screenshot-v1-8",
@@ -747430,7 +748728,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-ai-video-generator-text-video-screenshot-v1-9",
@@ -747468,6 +748766,386 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-screenshot-v2-0",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2248,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYdSMwZd92AgoCBwE-8f0gK3LwAEEK05awavzu6xtvlYuAk3rxLYBVvUe5uEQUOPQjrjJT-GhiWO8ImkmcgTgXXFRBj0Q=s1280",
+   "hash": "070c6e4d4d8e8f8f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#110a11",
+     "pct": 53
+    },
+    {
+     "hex": "#5b2010",
+     "pct": 12
+    },
+    {
+     "hex": "#072557",
+     "pct": 8
+    },
+    {
+     "hex": "#a64e26",
+     "pct": 5
+    },
+    {
+     "hex": "#923413",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-screenshot-v2-1",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2248,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYaVvAbZzs559KLoKVx1hi45E8Hyz3IgsxAt1dPacX7w7KPrIKVXSLEY8WXYuFy30Y5MwnKEbeOWwGje2WPCh3Ozdad0tEu=s1280",
+   "hash": "0b332b2d272d1317",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#171419",
+     "pct": 65
+    },
+    {
+     "hex": "#4f2f22",
+     "pct": 10
+    },
+    {
+     "hex": "#5e585a",
+     "pct": 6
+    },
+    {
+     "hex": "#142454",
+     "pct": 5
+    },
+    {
+     "hex": "#6c482f",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-screenshot-v2-2",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2248,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaVfYFcm4hOB6MFivxMCjQPlpBjs1qan3bzM7Wl6rkfPxoYLE9B-C5oU6t12kef5G8ilJQa9Vr1UxygDH2MzUqPMKNQTdWG=s1280",
+   "hash": "8e33232333432307",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#131419",
+     "pct": 51
+    },
+    {
+     "hex": "#55301d",
+     "pct": 10
+    },
+    {
+     "hex": "#5c585a",
+     "pct": 7
+    },
+    {
+     "hex": "#99582c",
+     "pct": 6
+    },
+    {
+     "hex": "#9c6e55",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-screenshot-v2-3",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2248,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaYYrdPNLUMvJS3N4zDZKn6SmLIm8sv2Vx1-BbRH7yCjGXuBZ3zov-HoXd3-mT8mFbreoE70NX1NayMlUpP4d44ieEDhGze=s1280",
+   "hash": "9e16376f331b5b3b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0c0f16",
+     "pct": 46
+    },
+    {
+     "hex": "#a56f50",
+     "pct": 7
+    },
+    {
+     "hex": "#cc956c",
+     "pct": 6
+    },
+    {
+     "hex": "#542f18",
+     "pct": 6
+    },
+    {
+     "hex": "#5e5b5d",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-screenshot-v2-4",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2248,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb5pdrOF-TUodf8wVaDYFvWDkvhG5QhQfrI8AuL9FhdAqmW2f1Nm2sbAmBK3zxXy_oAh2jT9wqtlwzM97WOdIGG2srLmuh0=s1280",
+   "hash": "96036f5313174f13",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0a0f1e",
+     "pct": 32
+    },
+    {
+     "hex": "#622612",
+     "pct": 10
+    },
+    {
+     "hex": "#a36f58",
+     "pct": 7
+    },
+    {
+     "hex": "#9d542c",
+     "pct": 6
+    },
+    {
+     "hex": "#d4aa9a",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-screenshot-v2-5",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2248,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZFtcf50SlTkbfxVQ-J8hYtvnsEAUHU_nbUwm5AWwXw1Nyk9-DTMMcTrOI9yAyYZ8vmkOBD602AYovMDSBJpxnPrKFYgg=s1280",
+   "hash": "031525676969252f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#121017",
+     "pct": 64
+    },
+    {
+     "hex": "#512b1f",
+     "pct": 8
+    },
+    {
+     "hex": "#5d5354",
+     "pct": 6
+    },
+    {
+     "hex": "#142653",
+     "pct": 4
+    },
+    {
+     "hex": "#9e6954",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-screenshot-v2-6",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2248,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphayWNqkbPQZr7q-ni70s48cGy93sxc-39-P4dpiJE-JEg4J613V1Tj_6oEk-KynOUcycnNnPLqmMF93vnzJhkurrngqbHgs=s1280",
+   "hash": "061f17271933130b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0c1220",
+     "pct": 44
+    },
+    {
+     "hex": "#61595a",
+     "pct": 12
+    },
+    {
+     "hex": "#572b24",
+     "pct": 10
+    },
+    {
+     "hex": "#956a5f",
+     "pct": 7
+    },
+    {
+     "hex": "#a0969a",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-screenshot-v2-7",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2248,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbQvRPKd5FWn4HbDkf8X8sNzl7iLGlnd_BB3xhKnaB3lJOOz5IuL7XhKWck8cn_1dCbNCrNZxIomaPsRcPXDPOZcaav7g=s1280",
+   "hash": "0708390f4d272333",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#090c19",
+     "pct": 49
+    },
+    {
+     "hex": "#142a51",
+     "pct": 12
+    },
+    {
+     "hex": "#59291d",
+     "pct": 7
+    },
+    {
+     "hex": "#5c5762",
+     "pct": 6
+    },
+    {
+     "hex": "#9c6a53",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-screenshot-v2-8",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1600,
+   "height": 1200,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbMQ-v9dEPIDGuA-F7-h84n7dALrKcQBr1j6eA_RUYAj7KKN-h6o_wsEWRw-bfQwWFoxyR5O3DB9mNw0M9yKFda4blVqw=s1280",
+   "hash": "860d2d0f2f4d4f8e",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0c0b15",
+     "pct": 59
+    },
+    {
+     "hex": "#062457",
+     "pct": 12
+    },
+    {
+     "hex": "#5b2010",
+     "pct": 9
+    },
+    {
+     "hex": "#a64f26",
+     "pct": 3
+    },
+    {
+     "hex": "#9f6a58",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-ai-video-generator-text-video-screenshot-v2-9",
+   "appId": "gp-ai-video-generator-text-video",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1600,
+   "height": 1200,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaQ4Bh72q8MXypjqUH1CsbwqGoirYYk-Usx3zMT3_t-0PmX33XxXGn9orX2qCPseBXjXFnr3hC-YOCSnHnOsDK6CSAHPrO9=s1280",
+   "hash": "0b37170b371f1707",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0f0e15",
+     "pct": 74
+    },
+    {
+     "hex": "#502f21",
+     "pct": 7
+    },
+    {
+     "hex": "#5e585a",
+     "pct": 4
+    },
+    {
+     "hex": "#142454",
+     "pct": 4
+    },
+    {
+     "hex": "#6a472f",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -868410,7 +870088,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-bilibili-app-in-screenshot-v2-1",
@@ -868448,7 +870126,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-bilibili-app-in-screenshot-v2-2",
@@ -868486,7 +870164,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-bilibili-app-in-screenshot-v2-3",
@@ -868524,7 +870202,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-bilibili-app-in-screenshot-v2-4",
@@ -868562,7 +870240,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-bilibili-app-in-screenshot-v2-5",
@@ -868600,7 +870278,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-02",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-bilibili-app-in-screenshot-v2-6",
@@ -868638,6 +870316,386 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-02",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-com-bilibili-app-in-screenshot-v3-0",
+   "appId": "gp-com-bilibili-app-in",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaFCf6BKlIDU_wKOqZuuP59w9Jfd4VzmP4mqiDt3SS_3PWK5xRuBm2Gq959qw677flSGkdV7JrBPF-xwF_rJgNoO-xtt0Lq=s1280",
+   "hash": "29232333332bab33",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0a1525",
+     "pct": 23
+    },
+    {
+     "hex": "#f4f4f4",
+     "pct": 21
+    },
+    {
+     "hex": "#08295b",
+     "pct": 16
+    },
+    {
+     "hex": "#a35a5a",
+     "pct": 6
+    },
+    {
+     "hex": "#a4a6a9",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-bilibili-app-in-screenshot-v3-1",
+   "appId": "gp-com-bilibili-app-in",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaGZTSIx_QC1bsHAQmXsTTAPkH5hrYtf8f8AAuqi7AQe9QGicq7_64RkRKcxiNKIKsnhWaUxsiuFw3z8HTwMBxjkSEarmA=s1280",
+   "hash": "97373b0a2b332323",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f6f5f4",
+     "pct": 27
+    },
+    {
+     "hex": "#0c1a2f",
+     "pct": 22
+    },
+    {
+     "hex": "#09285a",
+     "pct": 18
+    },
+    {
+     "hex": "#5b6264",
+     "pct": 8
+    },
+    {
+     "hex": "#999fa2",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-bilibili-app-in-screenshot-v3-2",
+   "appId": "gp-com-bilibili-app-in",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYNjxJiQ9AlnKPITQZltxnMtzUcD0WfKzK0yY9rij6SFutNOzHBp7lQ3wQfmoAhm1n6lOYcKox2vzO3fw3yRln3MzAf_gjF=s1280",
+   "hash": "161b132355334f0b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0c192f",
+     "pct": 28
+    },
+    {
+     "hex": "#eeeeee",
+     "pct": 19
+    },
+    {
+     "hex": "#092759",
+     "pct": 16
+    },
+    {
+     "hex": "#595a59",
+     "pct": 9
+    },
+    {
+     "hex": "#a09a9b",
+     "pct": 7
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-bilibili-app-in-screenshot-v3-3",
+   "appId": "gp-com-bilibili-app-in",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZYJaQ--qLnlsRXI3Rwi0uTwyb-BQdY0xdFnhTv72E1uHvIHZj75pecmwCPdCW3cBDL9fTi3QitdPyLw06H8svUub70Vw=s1280",
+   "hash": "411727330e0f1330",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#09162d",
+     "pct": 28
+    },
+    {
+     "hex": "#04265a",
+     "pct": 23
+    },
+    {
+     "hex": "#5e5d63",
+     "pct": 6
+    },
+    {
+     "hex": "#636995",
+     "pct": 4
+    },
+    {
+     "hex": "#999ba7",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-bilibili-app-in-screenshot-v3-4",
+   "appId": "gp-com-bilibili-app-in",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbUXjfp7hpf9Tfrf7BGbf_gtlt2D-Sem7_L0KGKIfsY7z4q7jIAhRqj2ENy47TsC65tJfbdxLiUFo2VKjjgAYp-VC_O0g=s1280",
+   "hash": "3b333f1b43531d1f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0d162b",
+     "pct": 25
+    },
+    {
+     "hex": "#efedec",
+     "pct": 24
+    },
+    {
+     "hex": "#072759",
+     "pct": 16
+    },
+    {
+     "hex": "#5e585e",
+     "pct": 6
+    },
+    {
+     "hex": "#a09da3",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-bilibili-app-in-screenshot-v3-5",
+   "appId": "gp-com-bilibili-app-in",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZIBUIhwaCJ8CXP1vcsWlu2wj6cMlj5zLaDoVotRdod9GANK6vsha3qVlklLgrb5OSg1XLlQ1v0nn3r-NlGD97rwhE-ccQ=s1280",
+   "hash": "2f33133361754b03",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f1ebef",
+     "pct": 39
+    },
+    {
+     "hex": "#09162e",
+     "pct": 19
+    },
+    {
+     "hex": "#082658",
+     "pct": 11
+    },
+    {
+     "hex": "#a3a1a6",
+     "pct": 5
+    },
+    {
+     "hex": "#5e5760",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-bilibili-app-in-screenshot-v3-6",
+   "appId": "gp-com-bilibili-app-in",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZwWVp6s6uOwIIsxUvKnVRY2M0_FuADXd4-_kkRNT60rnEe-5AjJSn-pfiTT6ucFBoOyuXSQeb-AFSSR1pa_DOxBpLuxg=s1280",
+   "hash": "96172b2b23232b03",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f4f4f4",
+     "pct": 56
+    },
+    {
+     "hex": "#011331",
+     "pct": 17
+    },
+    {
+     "hex": "#07285c",
+     "pct": 14
+    },
+    {
+     "hex": "#a9abaf",
+     "pct": 4
+    },
+    {
+     "hex": "#585960",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-bilibili-app-in-screenshot-v3-7",
+   "appId": "gp-com-bilibili-app-in",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 1024,
+   "height": 1366,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphanj1UIHxayh_iGfPQ-f0eeQ-ffnJuvsj7YtBNyXKNEDwAw1quDeq84rCYExWsL0sxQ-zgnfUbk_9Fh7obgXSm2ac-Z4oc=s1280",
+   "hash": "0b3229649627111e",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0a2455",
+     "pct": 22
+    },
+    {
+     "hex": "#08162f",
+     "pct": 22
+    },
+    {
+     "hex": "#04368e",
+     "pct": 13
+    },
+    {
+     "hex": "#1650a0",
+     "pct": 6
+    },
+    {
+     "hex": "#0369e8",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-bilibili-app-in-screenshot-v3-8",
+   "appId": "gp-com-bilibili-app-in",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 1024,
+   "height": 1366,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZk9YIvZqkiIkqHShY1_dHmWT0JmcAn8XaXt9-vpJ_Hum0sk-N0nNOy1nIyCNfqGUAqVPq3LDh-NhUaUvJtyTzC3G4STtk=s1280",
+   "hash": "0f83e36333139393",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0a1322",
+     "pct": 31
+    },
+    {
+     "hex": "#0a285a",
+     "pct": 16
+    },
+    {
+     "hex": "#f4f4f3",
+     "pct": 15
+    },
+    {
+     "hex": "#5a6165",
+     "pct": 6
+    },
+    {
+     "hex": "#9fa1a3",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-bilibili-app-in-screenshot-v3-9",
+   "appId": "gp-com-bilibili-app-in",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 1024,
+   "height": 1366,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYtyrSNz5VwaIbQX87ohJmppzNP-Pyunalh61EYPDVPRezFU25ZFkmEPifl0KM3cFkuGqu5rbOJ57nkwfGHccrU1g4hmqo=s1280",
+   "hash": "a61b19133b330313",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f0f0f0",
+     "pct": 23
+    },
+    {
+     "hex": "#08162f",
+     "pct": 19
+    },
+    {
+     "hex": "#082657",
+     "pct": 15
+    },
+    {
+     "hex": "#9a989a",
+     "pct": 6
+    },
+    {
+     "hex": "#63605d",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -922594,7 +924652,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-coupang-mobile-eats-screenshot-v2-1",
@@ -922632,7 +924690,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-coupang-mobile-eats-screenshot-v2-2",
@@ -922670,7 +924728,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-coupang-mobile-eats-screenshot-v2-3",
@@ -922708,7 +924766,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-coupang-mobile-eats-screenshot-v2-4",
@@ -922746,7 +924804,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-coupang-mobile-eats-screenshot-v2-5",
@@ -922784,7 +924842,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-coupang-mobile-eats-screenshot-v2-6",
@@ -922822,7 +924880,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-coupang-mobile-eats-screenshot-v2-7",
@@ -922860,7 +924918,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-coupang-mobile-eats-screenshot-v2-8",
@@ -922898,7 +924956,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-coupang-mobile-eats-screenshot-v2-9",
@@ -922936,6 +924994,386 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-com-coupang-mobile-eats-screenshot-v3-0",
+   "appId": "gp-com-coupang-mobile-eats",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbY08Onyq7H-UqpHJ9bCrY0JqDgOzq3H8Z-tni8v0sidH7e1nz-3HA8GGboB4cz62t4iq-lGYek1mzfAKL8euoOQCuzHCU=s1280",
+   "hash": "61d0c48e92b2f2f2",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#ebf2f7",
+     "pct": 76
+    },
+    {
+     "hex": "#afd4ee",
+     "pct": 5
+    },
+    {
+     "hex": "#9da2a7",
+     "pct": 4
+    },
+    {
+     "hex": "#5b5a5a",
+     "pct": 2
+    },
+    {
+     "hex": "#254f69",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-coupang-mobile-eats-screenshot-v3-1",
+   "appId": "gp-com-coupang-mobile-eats",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ6b41UlsKiS22iU3OPaQDlL7fdVbMLlpvwpZuYH8Hhc49nwIsWEDlVZqzCIMQjJkJm8ZiV8JAnFm00pCwDqF2kgXwbtQ=s1280",
+   "hash": "44e8e8f2e6a4b8fa",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e5f0f6",
+     "pct": 64
+    },
+    {
+     "hex": "#a0a3a5",
+     "pct": 13
+    },
+    {
+     "hex": "#b3d8f2",
+     "pct": 6
+    },
+    {
+     "hex": "#676869",
+     "pct": 4
+    },
+    {
+     "hex": "#195695",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-coupang-mobile-eats-screenshot-v3-2",
+   "appId": "gp-com-coupang-mobile-eats",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbMyhLUMJX_r27I07npIJlkbXC8XlZSNXpSP7NT52ML0IKZYLU-QsSmyYKhR6-d1P6AJLf8ukZyTR16t3XQdqZ0onJvmTg=s1280",
+   "hash": "02d09ef6c30fbb36",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#ecf4f9",
+     "pct": 45
+    },
+    {
+     "hex": "#faae09",
+     "pct": 9
+    },
+    {
+     "hex": "#abcbe1",
+     "pct": 6
+    },
+    {
+     "hex": "#0468fd",
+     "pct": 3
+    },
+    {
+     "hex": "#611f91",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-coupang-mobile-eats-screenshot-v3-3",
+   "appId": "gp-com-coupang-mobile-eats",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbb7jIjOa4MPMilhTN058B9-5G8Arv2eocvwmnD0FdwB0i8Ei8jX3cy939hQfY60wh7MfdQbKfZLOGUyMyaiIxXwSC_6RU=s1280",
+   "hash": "09e2c496c2ca5be4",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#ecf1f5",
+     "pct": 72
+    },
+    {
+     "hex": "#a1a0a1",
+     "pct": 5
+    },
+    {
+     "hex": "#b2d5ee",
+     "pct": 5
+    },
+    {
+     "hex": "#d2b2a7",
+     "pct": 2
+    },
+    {
+     "hex": "#616162",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-coupang-mobile-eats-screenshot-v3-4",
+   "appId": "gp-com-coupang-mobile-eats",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbjs0h8NokR7jI9FztoeahLwE64OCgQ6zqp60PFStn1mobS8LvdZkMj1akhqGjIan8N9RgzDV2loZkyQatjYZ_VCboRwkEI=s1280",
+   "hash": "13e8c886c78a8e86",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#edf4f9",
+     "pct": 85
+    },
+    {
+     "hex": "#afd6f1",
+     "pct": 5
+    },
+    {
+     "hex": "#9fa1a2",
+     "pct": 4
+    },
+    {
+     "hex": "#585e63",
+     "pct": 2
+    },
+    {
+     "hex": "#5db3fb",
+     "pct": 1
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-coupang-mobile-eats-screenshot-v3-5",
+   "appId": "gp-com-coupang-mobile-eats",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbaxiBmHToTLaDFcY4uyv-X9yBXxhrJTHuiQtZ1cx6q4kCxUBqMWgryUfYmX1_EcYfMjLunTjCYstRL_U8qRz4yY0OkcA=s1280",
+   "hash": "02d8d48ed8d2c0c0",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e9f3f9",
+     "pct": 66
+    },
+    {
+     "hex": "#a09f9e",
+     "pct": 5
+    },
+    {
+     "hex": "#afd5f0",
+     "pct": 5
+    },
+    {
+     "hex": "#5d5d5f",
+     "pct": 3
+    },
+    {
+     "hex": "#5ea6f2",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-coupang-mobile-eats-screenshot-v3-6",
+   "appId": "gp-com-coupang-mobile-eats",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbY08Onyq7H-UqpHJ9bCrY0JqDgOzq3H8Z-tni8v0sidH7e1nz-3HA8GGboB4cz62t4iq-lGYek1mzfAKL8euoOQCuzHCU=s1280",
+   "hash": "61d0c48e92b2f2f2",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#ebf2f7",
+     "pct": 76
+    },
+    {
+     "hex": "#afd4ee",
+     "pct": 5
+    },
+    {
+     "hex": "#9da2a7",
+     "pct": 4
+    },
+    {
+     "hex": "#5b5a5a",
+     "pct": 2
+    },
+    {
+     "hex": "#254f69",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-coupang-mobile-eats-screenshot-v3-7",
+   "appId": "gp-com-coupang-mobile-eats",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ6b41UlsKiS22iU3OPaQDlL7fdVbMLlpvwpZuYH8Hhc49nwIsWEDlVZqzCIMQjJkJm8ZiV8JAnFm00pCwDqF2kgXwbtQ=s1280",
+   "hash": "44e8e8f2e6a4b8fa",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e5f0f6",
+     "pct": 64
+    },
+    {
+     "hex": "#a0a3a5",
+     "pct": 13
+    },
+    {
+     "hex": "#b3d8f2",
+     "pct": 6
+    },
+    {
+     "hex": "#676869",
+     "pct": 4
+    },
+    {
+     "hex": "#195695",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-coupang-mobile-eats-screenshot-v3-8",
+   "appId": "gp-com-coupang-mobile-eats",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbMyhLUMJX_r27I07npIJlkbXC8XlZSNXpSP7NT52ML0IKZYLU-QsSmyYKhR6-d1P6AJLf8ukZyTR16t3XQdqZ0onJvmTg=s1280",
+   "hash": "02d09ef6c30fbb36",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#ecf4f9",
+     "pct": 45
+    },
+    {
+     "hex": "#faae09",
+     "pct": 9
+    },
+    {
+     "hex": "#abcbe1",
+     "pct": 6
+    },
+    {
+     "hex": "#0468fd",
+     "pct": 3
+    },
+    {
+     "hex": "#611f91",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-coupang-mobile-eats-screenshot-v3-9",
+   "appId": "gp-com-coupang-mobile-eats",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbb7jIjOa4MPMilhTN058B9-5G8Arv2eocvwmnD0FdwB0i8Ei8jX3cy939hQfY60wh7MfdQbKfZLOGUyMyaiIxXwSC_6RU=s1280",
+   "hash": "09e2c496c2ca5be4",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#ecf1f5",
+     "pct": 72
+    },
+    {
+     "hex": "#a1a0a1",
+     "pct": 5
+    },
+    {
+     "hex": "#b2d5ee",
+     "pct": 5
+    },
+    {
+     "hex": "#d2b2a7",
+     "pct": 2
+    },
+    {
+     "hex": "#616162",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -1197614,7 +1200052,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-myfitnesspal-android-screenshot-v2-1",
@@ -1197652,7 +1200090,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-myfitnesspal-android-screenshot-v2-2",
@@ -1197690,7 +1200128,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-myfitnesspal-android-screenshot-v2-3",
@@ -1197728,7 +1200166,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-myfitnesspal-android-screenshot-v2-4",
@@ -1197766,7 +1200204,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-myfitnesspal-android-screenshot-v2-5",
@@ -1197804,7 +1200242,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-myfitnesspal-android-screenshot-v2-6",
@@ -1197842,7 +1200280,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-myfitnesspal-android-screenshot-v2-7",
@@ -1197880,7 +1200318,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-myfitnesspal-android-screenshot-v2-8",
@@ -1197918,7 +1200356,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-myfitnesspal-android-screenshot-v2-9",
@@ -1197956,6 +1200394,386 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-com-myfitnesspal-android-screenshot-v3-0",
+   "appId": "gp-com-myfitnesspal-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2736,
+   "height": 1260,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZPRyPzBqkzPDG1z-3lDYt-4XZQDY5B8FfaHrW02WCxixReWwCeZvPrTvpLSDyPWqgVQEiv4Q5BufjGo3kCBigaRlbMdPA=s1280",
+   "hash": "6c6f79c21a399ec7",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#1e6ff1",
+     "pct": 27
+    },
+    {
+     "hex": "#939af9",
+     "pct": 16
+    },
+    {
+     "hex": "#e7eaf0",
+     "pct": 14
+    },
+    {
+     "hex": "#668ef5",
+     "pct": 12
+    },
+    {
+     "hex": "#4b7cf6",
+     "pct": 7
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-myfitnesspal-android-screenshot-v3-1",
+   "appId": "gp-com-myfitnesspal-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2736,
+   "height": 1260,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha0WH2alJhd699woXXfHbJ9Nby2FcAxVXE6ONV0T2wbPqSpEUTdG6Uq6U1IpzT3KJdRxxvvM1rXOB22P1cwQAlcgpiAWOFr=s1280",
+   "hash": "370383cb2333386f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f0f2f5",
+     "pct": 25
+    },
+    {
+     "hex": "#1b6ef0",
+     "pct": 24
+    },
+    {
+     "hex": "#9098f8",
+     "pct": 18
+    },
+    {
+     "hex": "#6b8bf4",
+     "pct": 15
+    },
+    {
+     "hex": "#4b7af0",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-myfitnesspal-android-screenshot-v3-2",
+   "appId": "gp-com-myfitnesspal-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2736,
+   "height": 1260,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbYEipYW4Ynx7hRgsgTW8mPlF-fFIixnTdnne3hRsaL-_YgR9jqnrvSfB11IMftiZ3iBpKcYzdXtFgLQhNFknP8wtQ4cpQ=s1280",
+   "hash": "3c011e3e2c38b5fe",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0768ed",
+     "pct": 17
+    },
+    {
+     "hex": "#9e8a6a",
+     "pct": 16
+    },
+    {
+     "hex": "#201d1c",
+     "pct": 11
+    },
+    {
+     "hex": "#917556",
+     "pct": 11
+    },
+    {
+     "hex": "#b3a993",
+     "pct": 9
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-myfitnesspal-android-screenshot-v3-3",
+   "appId": "gp-com-myfitnesspal-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2736,
+   "height": 1260,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZllaP1aBATQ_W_-d3livh75Z4CXPOs8JPBWu55LJnmwzeuGGMMmIaENOazXRHFE0RRVC5-5sXD12A7az_YdqkmsMSvQ_w=s1280",
+   "hash": "ce071b4c170b1b9b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#1a6ef0",
+     "pct": 25
+    },
+    {
+     "hex": "#ebebec",
+     "pct": 24
+    },
+    {
+     "hex": "#9b9cf2",
+     "pct": 13
+    },
+    {
+     "hex": "#ababa9",
+     "pct": 9
+    },
+    {
+     "hex": "#678bf5",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-myfitnesspal-android-screenshot-v3-4",
+   "appId": "gp-com-myfitnesspal-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2736,
+   "height": 1260,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYWjH4EdEFO09KruXdtN_ClipLOksZcB4O9HngCakfC2C7AsL9nP1G1zBJfvK8V5lgFwRufe99sXQjDLemkjuDBiuhFTH4=s1280",
+   "hash": "2a1f332303031fb6",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#dedfe2",
+     "pct": 32
+    },
+    {
+     "hex": "#1a6ef0",
+     "pct": 24
+    },
+    {
+     "hex": "#979df3",
+     "pct": 13
+    },
+    {
+     "hex": "#688cf5",
+     "pct": 10
+    },
+    {
+     "hex": "#b2c6e0",
+     "pct": 7
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-myfitnesspal-android-screenshot-v3-5",
+   "appId": "gp-com-myfitnesspal-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2736,
+   "height": 1260,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZdLc-9svVUhinngHmUt4vF7EvLxkTC0JZz9QR9bkbPj4abcxwnP76NdbZKGHrjVQv8FC3zgeJTp_Lz5Qxs4iU5iBip5l_d=s1280",
+   "hash": "4c27130b33332bb3",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#eff1f4",
+     "pct": 44
+    },
+    {
+     "hex": "#1a6ef0",
+     "pct": 25
+    },
+    {
+     "hex": "#9396fa",
+     "pct": 11
+    },
+    {
+     "hex": "#678bf7",
+     "pct": 8
+    },
+    {
+     "hex": "#4c7cf5",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-myfitnesspal-android-screenshot-v3-6",
+   "appId": "gp-com-myfitnesspal-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2736,
+   "height": 1260,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbmkvy_b-Xyp6xaIu9ycFjVTHIJNDXgvosq5L7Be28Ehj9a-mgxU2sqBD8R1mbRZVsm9tnGdgaxMTt0rPWTr5abBm9xnQ=s1280",
+   "hash": "de0f030313714ddd",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e4e7ea",
+     "pct": 41
+    },
+    {
+     "hex": "#186df0",
+     "pct": 23
+    },
+    {
+     "hex": "#9698f8",
+     "pct": 12
+    },
+    {
+     "hex": "#6590f4",
+     "pct": 10
+    },
+    {
+     "hex": "#4d7bf1",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-myfitnesspal-android-screenshot-v3-7",
+   "appId": "gp-com-myfitnesspal-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2736,
+   "height": 1260,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYLSQWCQWLU7tDXfIlPM9kwbVOWptZKeUPuiS9LbO-gZrRGWKLM0MS_fHMHd0fZ0_yDJqRe1yXAkzSCVh4lYS1ZbP6VlXIg=s1280",
+   "hash": "8c96334d450b03bb",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e5e5e8",
+     "pct": 29
+    },
+    {
+     "hex": "#196def",
+     "pct": 26
+    },
+    {
+     "hex": "#9597f8",
+     "pct": 13
+    },
+    {
+     "hex": "#688bf6",
+     "pct": 8
+    },
+    {
+     "hex": "#636265",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-myfitnesspal-android-screenshot-v3-8",
+   "appId": "gp-com-myfitnesspal-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2560,
+   "height": 1920,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZqYbD3ynw2eWI3Thw2FU7Jhr61_AY6UZaU3dsgjcUGkr9YLWgUNDi5ao92flZOOoGbcIiD-Hl09xnhCLlgXCY-7l8JRA=s1280",
+   "hash": "644e50774606a760",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#9898fc",
+     "pct": 28
+    },
+    {
+     "hex": "#1f6ff1",
+     "pct": 21
+    },
+    {
+     "hex": "#678cf6",
+     "pct": 14
+    },
+    {
+     "hex": "#e6ebf4",
+     "pct": 13
+    },
+    {
+     "hex": "#4b7cf6",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-myfitnesspal-android-screenshot-v3-9",
+   "appId": "gp-com-myfitnesspal-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2560,
+   "height": 1920,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbgpNd65uM0P6hSRYbtfK1lAfFIZXxRVuktNoigLZFeGzkQgNwicbKWMlzI2gEO-9SBNvY1TSLdf0Fa06jT6pK9Xjc1dkI=s1280",
+   "hash": "3b17e123139736f1",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f2f3f5",
+     "pct": 27
+    },
+    {
+     "hex": "#9b98f8",
+     "pct": 23
+    },
+    {
+     "hex": "#2070f1",
+     "pct": 23
+    },
+    {
+     "hex": "#668ef0",
+     "pct": 7
+    },
+    {
+     "hex": "#4f7aee",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -1205644,7 +1208462,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-newgen-edgelighting-screenshot-v1-1",
@@ -1205674,7 +1208492,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-newgen-edgelighting-screenshot-v1-2",
@@ -1205700,7 +1208518,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-newgen-edgelighting-screenshot-v1-3",
@@ -1205738,7 +1208556,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-newgen-edgelighting-screenshot-v1-4",
@@ -1205764,7 +1208582,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-newgen-edgelighting-screenshot-v1-5",
@@ -1205802,7 +1208620,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-newgen-edgelighting-screenshot-v1-6",
@@ -1205832,7 +1208650,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-newgen-edgelighting-screenshot-v1-7",
@@ -1205858,7 +1208676,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-newgen-edgelighting-screenshot-v1-8",
@@ -1205896,7 +1208714,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-newgen-edgelighting-screenshot-v1-9",
@@ -1205922,6 +1208740,382 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-com-newgen-edgelighting-screenshot-v2-0",
+   "appId": "gp-com-newgen-edgelighting",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2620,
+   "height": 1472,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYdvuvRkTM-z6w4mPm0HTnXonk3aBFEoZKEchTslBMyZeArkQBZHxnizHQlu8kLRJMlO3AFMRC15Z7h7lw1J4Sz24gb0sI=s1280",
+   "hash": "70f0e8e8e8e8f4f4",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f9f3f5",
+     "pct": 45
+    },
+    {
+     "hex": "#080809",
+     "pct": 36
+    },
+    {
+     "hex": "#572350",
+     "pct": 3
+    },
+    {
+     "hex": "#aea5a5",
+     "pct": 2
+    },
+    {
+     "hex": "#e3a9d8",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-newgen-edgelighting-screenshot-v2-1",
+   "appId": "gp-com-newgen-edgelighting",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2620,
+   "height": 1472,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZSt1N8LAojt9gmfNer36jzngGTdUdI-yNCa_aoXwu1bbj8lz6fjw9Qe0a9VtGqkNicqHSmYqGuZNM0yx_jbmQl-No1cVg=s1280",
+   "hash": "70e0ecccccccd4cc",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#fafbfc",
+     "pct": 50
+    },
+    {
+     "hex": "#0d0e0f",
+     "pct": 40
+    },
+    {
+     "hex": "#a7acaf",
+     "pct": 4
+    },
+    {
+     "hex": "#4f5654",
+     "pct": 2
+    },
+    {
+     "hex": "#264738",
+     "pct": 1
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-newgen-edgelighting-screenshot-v2-2",
+   "appId": "gp-com-newgen-edgelighting",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2620,
+   "height": 1472,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaFyn40BmYgEilwRBj1kuXkiqikhhb0xjHZ5_DT2arWRkdDC25xnIuujRITurbWGjdlVRLLweuinJyWTtdtCtQmIrg3aHA=s1280",
+   "hash": "70e0ecccccc4dccc",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f9fafb",
+     "pct": 51
+    },
+    {
+     "hex": "#100f12",
+     "pct": 40
+    },
+    {
+     "hex": "#a9aaaf",
+     "pct": 3
+    },
+    {
+     "hex": "#515154",
+     "pct": 3
+    },
+    {
+     "hex": "#22344d",
+     "pct": 1
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-newgen-edgelighting-screenshot-v2-3",
+   "appId": "gp-com-newgen-edgelighting",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1512,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaZlWaN5aKKyS2pdGN6O04HK2vdfTp3p0TqrhFsE4TrphFKzSO4UEE9KYteMu1kZWAFDPKwsT4LIQaPJ1M1uE2-WHwRDg=s1280",
+   "hash": "70e8d8f8d4ccdccc",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#fbfafa",
+     "pct": 52
+    },
+    {
+     "hex": "#0e0e11",
+     "pct": 33
+    },
+    {
+     "hex": "#545155",
+     "pct": 3
+    },
+    {
+     "hex": "#a6a2a6",
+     "pct": 3
+    },
+    {
+     "hex": "#271754",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-newgen-edgelighting-screenshot-v2-4",
+   "appId": "gp-com-newgen-edgelighting",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2626,
+   "height": 1472,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ3-voffnUAOKKltviIN6nkvND2W_sHH1NSCroaSFU8t9OoiyFaVgfFDi_IkAHGSrVWBkX7Yosyc-p6oUpO6VRGplF1O2qN=s1280",
+   "hash": "d2e0ecccccccccc4",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#faf9fb",
+     "pct": 50
+    },
+    {
+     "hex": "#101012",
+     "pct": 41
+    },
+    {
+     "hex": "#aca9ad",
+     "pct": 3
+    },
+    {
+     "hex": "#515153",
+     "pct": 3
+    },
+    {
+     "hex": "#b5b1c5",
+     "pct": 1
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-newgen-edgelighting-screenshot-v2-5",
+   "appId": "gp-com-newgen-edgelighting",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2620,
+   "height": 1472,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZh38rioRhQ_p3bq0ibK-utv1OuhdZaCwdQ21w3R0Qes6i5DZ7-egUwlEHUgGRVUR96zHnhH8evEbnXKZK0SooW6UFsh-hI=s1280",
+   "hash": "70f0d4d4d4dcd4f4",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f9f4f5",
+     "pct": 42
+    },
+    {
+     "hex": "#09080a",
+     "pct": 42
+    },
+    {
+     "hex": "#5d5961",
+     "pct": 2
+    },
+    {
+     "hex": "#a8a3a7",
+     "pct": 2
+    },
+    {
+     "hex": "#592253",
+     "pct": 2
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-newgen-edgelighting-screenshot-v2-6",
+   "appId": "gp-com-newgen-edgelighting",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2620,
+   "height": 1472,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYTrMnaod6p6R1Wc3c239tI3YJNhUFibQd6_CLgw91DF3JjfSFqQjCZjz-jDcKJsZhmiwGjoyWl3bFvZRZjUEr17pX6GA=s1280",
+   "hash": "70f0c4ccccdcd4dc",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f9fafb",
+     "pct": 48
+    },
+    {
+     "hex": "#0c0e0e",
+     "pct": 43
+    },
+    {
+     "hex": "#a7abad",
+     "pct": 3
+    },
+    {
+     "hex": "#515856",
+     "pct": 2
+    },
+    {
+     "hex": "#264638",
+     "pct": 1
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-newgen-edgelighting-screenshot-v2-7",
+   "appId": "gp-com-newgen-edgelighting",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2620,
+   "height": 1472,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYV8PFxyZ-jAktjYpk7CpxvsXtKCmC7PMFujenJaeU-B4m-nIgI35HWgleLSRQZkdgfmDdJA2l8Ijoep0Xc3aj9PInXm_k=s1280",
+   "hash": "70e0d4d4dcc4dccc",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#fafafc",
+     "pct": 46
+    },
+    {
+     "hex": "#0e0d10",
+     "pct": 45
+    },
+    {
+     "hex": "#a5a7ac",
+     "pct": 4
+    },
+    {
+     "hex": "#56575a",
+     "pct": 3
+    },
+    {
+     "hex": "#2963ae",
+     "pct": 1
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-newgen-edgelighting-screenshot-v2-8",
+   "appId": "gp-com-newgen-edgelighting",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1512,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbbE6MDRhYI-JyRxWGEN8CEp6hdeXzC9dHTeAKuVP0a00cdZRLKOdyH9rH4-scEuIGFhFDziBOmzx9oiq5JZYNjDFLL5A=s1280",
+   "hash": "70e8d4d4d4ccdccc",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#fbfafb",
+     "pct": 49
+    },
+    {
+     "hex": "#0e0d10",
+     "pct": 36
+    },
+    {
+     "hex": "#a59fa4",
+     "pct": 4
+    },
+    {
+     "hex": "#555257",
+     "pct": 3
+    },
+    {
+     "hex": "#261654",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-newgen-edgelighting-screenshot-v2-9",
+   "appId": "gp-com-newgen-edgelighting",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2626,
+   "height": 1472,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYrTtjOpkVpMmZXQHAHd05m0HnzNBOho-0jifOOtshjdGQj95KZxh5j2gXMeRd7K4h-IlHLPX8w6yjyFWdzJ2kL3ZGuzS4=s1280",
+   "hash": "d0f0c4ccccccccc4",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0f0f11",
+     "pct": 46
+    },
+    {
+     "hex": "#faf9fb",
+     "pct": 46
+    },
+    {
+     "hex": "#a7a3a7",
+     "pct": 4
+    },
+    {
+     "hex": "#58585d",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -1247320,6 +1250514,44 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-product_header-v2-0",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "product_header",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 500,
+   "height": 1024,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha1v6K9W9kAhIOah6OslLoaW9Hvjcp9hkuHD9YoLtlDDRX1voCpU2gmt1ViBOD4ZKT7Z7lRJKXcORxSYpXRDJqKNGft8Q=s1024",
+   "hash": "97766a766a8a4ac4",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#5d1f1a",
+     "pct": 34
+    },
+    {
+     "hex": "#9f6557",
+     "pct": 13
+    },
+    {
+     "hex": "#2a1211",
+     "pct": 11
+    },
+    {
+     "hex": "#95231e",
+     "pct": 10
+    },
+    {
+     "hex": "#e2a892",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -1247358,7 +1250590,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-papegames-lysk-en-screenshot-v1-1",
@@ -1247396,7 +1250628,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-papegames-lysk-en-screenshot-v1-2",
@@ -1247434,7 +1250666,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-papegames-lysk-en-screenshot-v1-3",
@@ -1247472,7 +1250704,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-papegames-lysk-en-screenshot-v1-4",
@@ -1247510,7 +1250742,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-papegames-lysk-en-screenshot-v1-5",
@@ -1247548,7 +1250780,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-papegames-lysk-en-screenshot-v1-6",
@@ -1247586,7 +1250818,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-papegames-lysk-en-screenshot-v1-7",
@@ -1247624,7 +1250856,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-papegames-lysk-en-screenshot-v1-8",
@@ -1247662,7 +1250894,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-papegames-lysk-en-screenshot-v1-9",
@@ -1247700,6 +1250932,386 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-screenshot-v2-0",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYWGgPmh4_9PRZzeUu8V0bOodbAqcD5xTEjm_l-0zi1QWDyO4kNgVN4_nC8Gnnbv5NBRxwcbqmSD7NVDg3JhAAb8FuOSBI=s1280",
+   "hash": "be2ec263690b4d5c",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#5e251e",
+     "pct": 34
+    },
+    {
+     "hex": "#271313",
+     "pct": 22
+    },
+    {
+     "hex": "#a36451",
+     "pct": 11
+    },
+    {
+     "hex": "#9c4d34",
+     "pct": 8
+    },
+    {
+     "hex": "#902d20",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-screenshot-v2-1",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ5lNVTFi9R4k0ymECnlmw8bIenE1icRWZXiSSO8y0lE6Jw8R_cMDAoDzcYA17HZwSwlQC91ZzUB-f1m9i3YYLqUj3vjw=s1280",
+   "hash": "2662c6263204cb13",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#5f1e1a",
+     "pct": 24
+    },
+    {
+     "hex": "#9c635f",
+     "pct": 16
+    },
+    {
+     "hex": "#972822",
+     "pct": 11
+    },
+    {
+     "hex": "#30100f",
+     "pct": 8
+    },
+    {
+     "hex": "#695054",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-screenshot-v2-2",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbVhbp-mhhT2J7dQadbuz8yqM8HuDtjhu8s1aKCMTsYnbHxYM2vpdxMS03qQ58dLJsmY1KwujYUCd5gzEcx1GJ-NXTCVqo=s1280",
+   "hash": "333373b36b2d2112",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#5d211d",
+     "pct": 35
+    },
+    {
+     "hex": "#2c1113",
+     "pct": 16
+    },
+    {
+     "hex": "#9f6156",
+     "pct": 11
+    },
+    {
+     "hex": "#932d26",
+     "pct": 8
+    },
+    {
+     "hex": "#e1a793",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-screenshot-v2-3",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZTydkKXb6aIYE-KLry_fY67xuOWWtovPx9-iHBJsdXoyS84o17z9CjGGGF2P183BqIVH0iXh7vqlCCfwW2k9kVwqxkjm8=s1280",
+   "hash": "236367238d0bcd13",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#5c2319",
+     "pct": 34
+    },
+    {
+     "hex": "#2f110e",
+     "pct": 14
+    },
+    {
+     "hex": "#e49867",
+     "pct": 9
+    },
+    {
+     "hex": "#9e4f34",
+     "pct": 9
+    },
+    {
+     "hex": "#a36452",
+     "pct": 9
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-screenshot-v2-4",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZguvyRynv_iC5DA4LvGQqT10nibvTcsgrTDkhk3qkCKv4La23Y-0Oowdz71t6Vj_caEGrYBr486G_sCiI8U88Ssfv4GqU=s1280",
+   "hash": "b4675332481b3b1b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#5c231c",
+     "pct": 35
+    },
+    {
+     "hex": "#2c1010",
+     "pct": 18
+    },
+    {
+     "hex": "#9f6358",
+     "pct": 13
+    },
+    {
+     "hex": "#daa695",
+     "pct": 8
+    },
+    {
+     "hex": "#903223",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-screenshot-v2-5",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb0QH0luaaCcF_tXs2b5j_pv4keSGkHW-DVB9BDtWKWyG81ODhrENCGxRZ5_X_VfW4LN0KViNPxFekCizZEF4E4-zPLuNfT=s1280",
+   "hash": "0fc7a7b9b3614d2f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#601e1a",
+     "pct": 21
+    },
+    {
+     "hex": "#942d22",
+     "pct": 11
+    },
+    {
+     "hex": "#2a1b20",
+     "pct": 9
+    },
+    {
+     "hex": "#e1d7d9",
+     "pct": 9
+    },
+    {
+     "hex": "#a798a1",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-screenshot-v2-6",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYWGgPmh4_9PRZzeUu8V0bOodbAqcD5xTEjm_l-0zi1QWDyO4kNgVN4_nC8Gnnbv5NBRxwcbqmSD7NVDg3JhAAb8FuOSBI=s1280",
+   "hash": "be2ec263690b4d5c",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#5e251e",
+     "pct": 34
+    },
+    {
+     "hex": "#271313",
+     "pct": 22
+    },
+    {
+     "hex": "#a36451",
+     "pct": 11
+    },
+    {
+     "hex": "#9c4d34",
+     "pct": 8
+    },
+    {
+     "hex": "#902d20",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-screenshot-v2-7",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ5lNVTFi9R4k0ymECnlmw8bIenE1icRWZXiSSO8y0lE6Jw8R_cMDAoDzcYA17HZwSwlQC91ZzUB-f1m9i3YYLqUj3vjw=s1280",
+   "hash": "2662c6263204cb13",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#5f1e1a",
+     "pct": 24
+    },
+    {
+     "hex": "#9c635f",
+     "pct": 16
+    },
+    {
+     "hex": "#972822",
+     "pct": 11
+    },
+    {
+     "hex": "#30100f",
+     "pct": 8
+    },
+    {
+     "hex": "#695054",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-screenshot-v2-8",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbVhbp-mhhT2J7dQadbuz8yqM8HuDtjhu8s1aKCMTsYnbHxYM2vpdxMS03qQ58dLJsmY1KwujYUCd5gzEcx1GJ-NXTCVqo=s1280",
+   "hash": "333373b36b2d2112",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#5d211d",
+     "pct": 35
+    },
+    {
+     "hex": "#2c1113",
+     "pct": 16
+    },
+    {
+     "hex": "#9f6156",
+     "pct": 11
+    },
+    {
+     "hex": "#932d26",
+     "pct": 8
+    },
+    {
+     "hex": "#e1a793",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-papegames-lysk-en-screenshot-v2-9",
+   "appId": "gp-com-papegames-lysk-en",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZTydkKXb6aIYE-KLry_fY67xuOWWtovPx9-iHBJsdXoyS84o17z9CjGGGF2P183BqIVH0iXh7vqlCCfwW2k9kVwqxkjm8=s1280",
+   "hash": "236367238d0bcd13",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#5c2319",
+     "pct": 34
+    },
+    {
+     "hex": "#2f110e",
+     "pct": 14
+    },
+    {
+     "hex": "#e49867",
+     "pct": 9
+    },
+    {
+     "hex": "#9e4f34",
+     "pct": 9
+    },
+    {
+     "hex": "#a36452",
+     "pct": 9
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -1385534,6 +1389146,44 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-product_header-v3-0",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "product_header",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 500,
+   "height": 1024,
+   "imageUrl": "https://play-lh.googleusercontent.com/JMMmD3gTHzSWzfjOgsbOmtlodbMsjbvlceKmuRxMz7BQm7FM6tc7aUlCP6PIVSgcyk6FOV-iws1nXi2Agn6oyXU=s1024",
+   "hash": "1f172347a68e2a9b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#131ba7",
+     "pct": 9
+    },
+    {
+     "hex": "#239af3",
+     "pct": 9
+    },
+    {
+     "hex": "#2562da",
+     "pct": 8
+    },
+    {
+     "hex": "#a35d60",
+     "pct": 6
+    },
+    {
+     "hex": "#1b2ecc",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -1385952,7 +1389602,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v2-1",
@@ -1385990,7 +1389640,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v2-2",
@@ -1386028,7 +1389678,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v2-3",
@@ -1386066,7 +1389716,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v2-4",
@@ -1386104,7 +1389754,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v2-5",
@@ -1386142,7 +1389792,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v2-6",
@@ -1386180,7 +1389830,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v2-7",
@@ -1386218,7 +1389868,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v2-8",
@@ -1386256,7 +1389906,7 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v2-9",
@@ -1386294,6 +1389944,386 @@
    "tags": null,
    "version": 2,
    "firstSeenAt": "2026-12-09",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v3-0",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/iMi7X-iT7ZeFWAzJ6by8I-du3_0ubHhhL0WKGyzdbDBiUi-2tA2n4Xz3TcNqHPxYdgYoTe3cT6jaXFzSqiHY--A=s1280",
+   "hash": "50274d4c27e6e54d",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f3e1e4",
+     "pct": 18
+    },
+    {
+     "hex": "#6599ef",
+     "pct": 14
+    },
+    {
+     "hex": "#a0a4e7",
+     "pct": 11
+    },
+    {
+     "hex": "#edd3a0",
+     "pct": 8
+    },
+    {
+     "hex": "#e0add9",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v3-1",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/W-jwDtrU1k-pHqdkn-gs7Z0KWgM32at43PnjayuDjD_RaXWpquZDUDGs-7bkZylGqbt7EGqK6jy3Gf5foDv40A=s1280",
+   "hash": "4edb9848dacc2cd0",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f6a511",
+     "pct": 7
+    },
+    {
+     "hex": "#1f9ee7",
+     "pct": 7
+    },
+    {
+     "hex": "#a0a2a2",
+     "pct": 6
+    },
+    {
+     "hex": "#5c9ed8",
+     "pct": 5
+    },
+    {
+     "hex": "#e3a062",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v3-2",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/Y4fT5eZs0mlmfA2UEY7s_Q6x3Q5mosRt4tG94rOTWgjg4xQhi8ZajfM2q5xFHVrUMlNOAHnoBgAR_f2fz5iPMg=s1280",
+   "hash": "5e32b6b2da9a07dc",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f7d5a9",
+     "pct": 16
+    },
+    {
+     "hex": "#f4a716",
+     "pct": 15
+    },
+    {
+     "hex": "#eeaaa6",
+     "pct": 11
+    },
+    {
+     "hex": "#f9cf2c",
+     "pct": 7
+    },
+    {
+     "hex": "#f6d458",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v3-3",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/8w7MDm5zsHkt5xUY_gO7E4Pt_Lh1Gmx0Ax2ZjX6ZEE54e7FLXKAt_tChLbuBlq4vQyrO1EsdGxNpbDG19PW3k3M=s1280",
+   "hash": "7f6b2371590bcb8c",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e7e7e3",
+     "pct": 16
+    },
+    {
+     "hex": "#e3d9a2",
+     "pct": 7
+    },
+    {
+     "hex": "#a0a4a3",
+     "pct": 7
+    },
+    {
+     "hex": "#a1d3e5",
+     "pct": 6
+    },
+    {
+     "hex": "#5bcfed",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v3-4",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/qIGL9AONjEKEiCeKv551m8SiZlmR1MHIAm5mvY3P4uhMPbeqaDvHty5MORmSE4awm37FgLqw94a52OhwI6UT65c=s1280",
+   "hash": "070f33333b183669",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e99e21",
+     "pct": 20
+    },
+    {
+     "hex": "#2590eb",
+     "pct": 10
+    },
+    {
+     "hex": "#ac6028",
+     "pct": 10
+    },
+    {
+     "hex": "#589ce5",
+     "pct": 7
+    },
+    {
+     "hex": "#ca7522",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v3-5",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/EM2rpSp2QW1CAe1sP4Y0wsSsJl0UpGKXvL1L_1Yub8jzu1W4xOMXZuwVsl3613uJNLGSCvOHVHxoocHi28MJ=s1280",
+   "hash": "176d781c34b692e8",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#ebd5af",
+     "pct": 18
+    },
+    {
+     "hex": "#e8d7d2",
+     "pct": 11
+    },
+    {
+     "hex": "#f4a012",
+     "pct": 7
+    },
+    {
+     "hex": "#215ce1",
+     "pct": 5
+    },
+    {
+     "hex": "#d8b0a3",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v3-6",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/n9h7HKe2FE_YVeA0y3pyrI_FGZHDI2sZuUQxkKWNdAOujuEmOFbIW1mm4SaVMR94ZibLR1janOH10ScYgwOz=s1280",
+   "hash": "1c9ee7e74e463671",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#e09e67",
+     "pct": 13
+    },
+    {
+     "hex": "#f4d5a0",
+     "pct": 13
+    },
+    {
+     "hex": "#a76255",
+     "pct": 11
+    },
+    {
+     "hex": "#f4a40f",
+     "pct": 10
+    },
+    {
+     "hex": "#e6a798",
+     "pct": 9
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v3-7",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/50btdnxaMEvCUVx1FKaBRQ3coCpIZ8pKXeUJrz0Dkm5HzUoQyaiU4uQqQFB_9cdPpTPi3z65cFLNx2eVD0HK9w=s1280",
+   "hash": "4a37254d3f66644d",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f1e3e2",
+     "pct": 14
+    },
+    {
+     "hex": "#9ca7ec",
+     "pct": 14
+    },
+    {
+     "hex": "#e4ace4",
+     "pct": 10
+    },
+    {
+     "hex": "#ecd3a1",
+     "pct": 10
+    },
+    {
+     "hex": "#fba80f",
+     "pct": 9
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v3-8",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/D0GIOVSAsCdVqJ3V8KmESK4l-Q-ws7tTvxo_CpHSajy_c2yNsp5WHyGZYJeaKwwQoBX_5qPZZhsO8S4x6zfamg=s1280",
+   "hash": "eecad8a8caccccd1",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f8a812",
+     "pct": 9
+    },
+    {
+     "hex": "#1b9dec",
+     "pct": 7
+    },
+    {
+     "hex": "#1be0f5",
+     "pct": 6
+    },
+    {
+     "hex": "#f2da5c",
+     "pct": 6
+    },
+    {
+     "hex": "#a0a2a5",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-com-superplaystudios-disneysolitairedreams-screenshot-v3-9",
+   "appId": "gp-com-superplaystudios-disneysolitairedreams",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2208,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/FqqOlhgUzkJMpymUFes2wkS1qCdIHH0f5R5LskF5zFpxWCYPxRnbvSziOrVw24GzCh-LpqTwmCq0g3rehIb3uQ=s1280",
+   "hash": "7f3696f0d39204d5",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f6a715",
+     "pct": 16
+    },
+    {
+     "hex": "#f5d7aa",
+     "pct": 15
+    },
+    {
+     "hex": "#f9cf2b",
+     "pct": 9
+    },
+    {
+     "hex": "#eda9ac",
+     "pct": 9
+    },
+    {
+     "hex": "#f7d459",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 3,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -1477152,7 +1481182,7 @@
    "orientation": "landscape",
    "width": 1920,
    "height": 1080,
-   "imageUrl": "https://play-lh.googleusercontent.com/pu_xLokewOwt678NaIqBShycXMx5RVwGHFS5ZvmY4kld-cANJuIc4VpvDSxUAfEfYkmJFISoAsOKTRPPkPKv=s1280",
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb2VavR9unhZ02f-vquermUKQAkkRwlj50bZwjeXAZTFYkcDGVJ_LQZMPXx22CfH1-oqlfOZHNOyPYL79nN8lXG1LAEZfk=s1280",
    "hash": "27c664644c4c4e48",
    "headline": "",
    "colors": [
@@ -1534834,6 +1538864,44 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-funvent-tilepark-product_header-v2-0",
+   "appId": "gp-funvent-tilepark",
+   "kind": "product_header",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 500,
+   "height": 1024,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphah1944IZ8U4r9SVXNynguoq477jQjwq6DbdkEVhH3nn6pB190MJ6sLZfg3eR1VUaJz-ctzgTKAki1F0ziApsKubihAd1o=s1024",
+   "hash": "8f0f27131b3f0f1f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#2f5427",
+     "pct": 16
+    },
+    {
+     "hex": "#223014",
+     "pct": 11
+    },
+    {
+     "hex": "#d7e1e3",
+     "pct": 10
+    },
+    {
+     "hex": "#97b05e",
+     "pct": 8
+    },
+    {
+     "hex": "#a7d4dc",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -1534872,7 +1538940,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-funvent-tilepark-screenshot-v1-1",
@@ -1534910,7 +1538978,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-funvent-tilepark-screenshot-v1-2",
@@ -1534948,7 +1539016,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-funvent-tilepark-screenshot-v1-3",
@@ -1534986,7 +1539054,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-funvent-tilepark-screenshot-v1-4",
@@ -1535024,7 +1539092,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-funvent-tilepark-screenshot-v1-5",
@@ -1535062,7 +1539130,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-funvent-tilepark-screenshot-v1-6",
@@ -1535100,7 +1539168,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-funvent-tilepark-screenshot-v1-7",
@@ -1535138,7 +1539206,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-funvent-tilepark-screenshot-v1-8",
@@ -1535176,7 +1539244,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-funvent-tilepark-screenshot-v1-9",
@@ -1535214,6 +1539282,386 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-funvent-tilepark-screenshot-v2-0",
+   "appId": "gp-funvent-tilepark",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2000,
+   "height": 1000,
+   "imageUrl": "https://play-lh.googleusercontent.com/5y-fIeu0mBw6B-IPOJy-OePKkJIx6tILykisBISkpyS0dSJZksre0-Dy2loxxK4dcBqw5t_CzjQIO8KLAHd78OY=s1280",
+   "hash": "dc33333b0d969e2b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#d6dfe1",
+     "pct": 19
+    },
+    {
+     "hex": "#096b96",
+     "pct": 16
+    },
+    {
+     "hex": "#b08e6a",
+     "pct": 12
+    },
+    {
+     "hex": "#9ca4a0",
+     "pct": 12
+    },
+    {
+     "hex": "#678d95",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-funvent-tilepark-screenshot-v2-1",
+   "appId": "gp-funvent-tilepark",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2000,
+   "height": 1000,
+   "imageUrl": "https://play-lh.googleusercontent.com/Diub6RKw9Us3iTzQaftt3Fvnio1qseAIzhuhpJlneiIqCK5uL7z7c_E-Prl4ymUm7Mg4igLAGb-JJsHWnLfYxlY=s1280",
+   "hash": "1fb7330b0f2b132b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#92512e",
+     "pct": 14
+    },
+    {
+     "hex": "#9c9b94",
+     "pct": 13
+    },
+    {
+     "hex": "#69635b",
+     "pct": 13
+    },
+    {
+     "hex": "#907163",
+     "pct": 10
+    },
+    {
+     "hex": "#dde8ea",
+     "pct": 9
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-funvent-tilepark-screenshot-v2-2",
+   "appId": "gp-funvent-tilepark",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2000,
+   "height": 1000,
+   "imageUrl": "https://play-lh.googleusercontent.com/4LnxMsVLKUqjWXQIj4ady2y6gq8blgDMtoOdnXdKKnoR_4H1VNXQpxW9zvAvv4KcKfKfnWRyQmiaXoUcqdtV4g=s1280",
+   "hash": "c6b2ccccaadc3f2b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#a1a7a0",
+     "pct": 20
+    },
+    {
+     "hex": "#cec8b7",
+     "pct": 15
+    },
+    {
+     "hex": "#d7e1e2",
+     "pct": 14
+    },
+    {
+     "hex": "#61655d",
+     "pct": 10
+    },
+    {
+     "hex": "#9ea259",
+     "pct": 9
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-funvent-tilepark-screenshot-v2-3",
+   "appId": "gp-funvent-tilepark",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2000,
+   "height": 1000,
+   "imageUrl": "https://play-lh.googleusercontent.com/Xn43Tp20ahw9zvBMxsWmdAsLv-wx7X92pb1X8d2loFtTjXtY9sxJus8LzmKPGkP2D_SYit9P7EJbNMCteeuo=s1280",
+   "hash": "368e8c2f070b232b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#a4a19b",
+     "pct": 23
+    },
+    {
+     "hex": "#636352",
+     "pct": 10
+    },
+    {
+     "hex": "#5e5a33",
+     "pct": 8
+    },
+    {
+     "hex": "#d4b093",
+     "pct": 7
+    },
+    {
+     "hex": "#d8e4e7",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-funvent-tilepark-screenshot-v2-4",
+   "appId": "gp-funvent-tilepark",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/slzSe5T9I-IpK8eekZ-LWJvZRNO1-6oOOIX6jVJdv9ryRAMLuxJLQH2UJi3tMKpy_hgMXOKyl5WhC9ZQOnKF=s1280",
+   "hash": "4d0a0b730f0e362e",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#9ea656",
+     "pct": 19
+    },
+    {
+     "hex": "#dbe7ea",
+     "pct": 13
+    },
+    {
+     "hex": "#595c2f",
+     "pct": 11
+    },
+    {
+     "hex": "#5f6858",
+     "pct": 8
+    },
+    {
+     "hex": "#959e95",
+     "pct": 5
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-funvent-tilepark-screenshot-v2-5",
+   "appId": "gp-funvent-tilepark",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/xscDFfzZKZ01gaq61XpMujfKrezrSgwz4fFMXypcEprCPPfr9jtW7ZuNtxm6VD6OM624wNNEdjUnu6MPxXb1xw=s1280",
+   "hash": "4cf4090b4d32b22a",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#0b6c95",
+     "pct": 21
+    },
+    {
+     "hex": "#9ba3a1",
+     "pct": 14
+    },
+    {
+     "hex": "#d7dcdf",
+     "pct": 13
+    },
+    {
+     "hex": "#b18d6b",
+     "pct": 12
+    },
+    {
+     "hex": "#668d96",
+     "pct": 10
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-funvent-tilepark-screenshot-v2-6",
+   "appId": "gp-funvent-tilepark",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/Y_4Aga1MkUF3yVq7XPOvDg0BW1TZ1jZe2h-Bp6prOM5aElq3mziRQvdDjkZ8Jc2ByiOTz03pnZzQngwWR5LU8A=s1280",
+   "hash": "0ff745cc4c55372b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#695f5a",
+     "pct": 16
+    },
+    {
+     "hex": "#95522e",
+     "pct": 13
+    },
+    {
+     "hex": "#dae6e9",
+     "pct": 10
+    },
+    {
+     "hex": "#9e9b94",
+     "pct": 10
+    },
+    {
+     "hex": "#957160",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-funvent-tilepark-screenshot-v2-7",
+   "appId": "gp-funvent-tilepark",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY_pch_iuUYMfm6sOyPdlKvM_52QwO5kGDMUX-meKzGDb8mbMRTHh-L2fSdmjy2C920JRW7C9Cy6PGRBn3JVjqxQoOfpQ=s1280",
+   "hash": "036169232b0f3727",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#d9a698",
+     "pct": 18
+    },
+    {
+     "hex": "#d7e0e2",
+     "pct": 11
+    },
+    {
+     "hex": "#a6999c",
+     "pct": 9
+    },
+    {
+     "hex": "#64695c",
+     "pct": 8
+    },
+    {
+     "hex": "#a9d3db",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-funvent-tilepark-screenshot-v2-8",
+   "appId": "gp-funvent-tilepark",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/d8j3QVQyEsR8Y2u91N6WDWmSsmZrzwjhs_P0QjrAPx9XlFkiX3w2OP7qvw9z83Xn3YUmVzKXrx3QciXAt7HWgg=s1280",
+   "hash": "45032b510f8e972b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#dbe8ea",
+     "pct": 15
+    },
+    {
+     "hex": "#9ea559",
+     "pct": 14
+    },
+    {
+     "hex": "#282e1e",
+     "pct": 8
+    },
+    {
+     "hex": "#585f2e",
+     "pct": 8
+    },
+    {
+     "hex": "#949f9b",
+     "pct": 7
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-funvent-tilepark-screenshot-v2-9",
+   "appId": "gp-funvent-tilepark",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080,
+   "imageUrl": "https://play-lh.googleusercontent.com/RfxX_I86sVmCv31n4zX7XiXEE15r6_h-QpeXYmzFMXlA9y6AL3ca1tXz0UGER7ZPRC3m9ugFdauIootHkkoc=s1280",
+   "hash": "4d021b0f0d33972b",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#9da35b",
+     "pct": 16
+    },
+    {
+     "hex": "#5c6130",
+     "pct": 11
+    },
+    {
+     "hex": "#dee9eb",
+     "pct": 8
+    },
+    {
+     "hex": "#282e1e",
+     "pct": 8
+    },
+    {
+     "hex": "#636f5a",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -1563594,7 +1568042,7 @@
    "orientation": "portrait",
    "width": 500,
    "height": 1024,
-   "imageUrl": "https://play-lh.googleusercontent.com/JSMMNpguz5G1OUs26ehQtGzXorxrgHiV89W9VCqslAulGIPzJZtjWvwLOIK-PD_MFOSQhovTs9Rsux7G477PExw=s1024",
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphazONc9fn0AlYSLFr5o0ztHTxNRTJRVRK1yBx9fuFgTV8y3poUmg_eU0Glpfgfor28FVdOmRhiYKRL4s-QAvXoSNPFALw=s1024",
    "hash": "8dcdcd4d8d8d0bc3",
    "headline": "",
    "colors": [
@@ -1563660,7 +1568108,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-io-yuka-android-screenshot-v1-1",
@@ -1563698,7 +1568146,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-io-yuka-android-screenshot-v1-2",
@@ -1563736,7 +1568184,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-io-yuka-android-screenshot-v1-3",
@@ -1563774,7 +1568222,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-io-yuka-android-screenshot-v1-4",
@@ -1563812,7 +1568260,7 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-io-yuka-android-screenshot-v1-5",
@@ -1563850,6 +1568298,234 @@
    "tags": null,
    "version": 1,
    "firstSeenAt": "2026-10-28",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-io-yuka-android-screenshot-v2-0",
+   "appId": "gp-io-yuka-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2796,
+   "height": 1290,
+   "imageUrl": "https://play-lh.googleusercontent.com/SvXwHVtssSRVO2H4qIi8EA3D36tuewr8hdF7Q_Xn1RW1aKZ5y09w32ftsvzRIrK7juNs51X498i1xW5dz6GN=s1280",
+   "hash": "9655514145454545",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f7f8f7",
+     "pct": 63
+    },
+    {
+     "hex": "#47bb78",
+     "pct": 14
+    },
+    {
+     "hex": "#35a765",
+     "pct": 8
+    },
+    {
+     "hex": "#4ac17d",
+     "pct": 5
+    },
+    {
+     "hex": "#91d4af",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-io-yuka-android-screenshot-v2-1",
+   "appId": "gp-io-yuka-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2796,
+   "height": 1290,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb8Xv1i3srqSMtCVgu3ImlbaH9MpsprtCBr5V7X7Wh0J4CaURa1Q8Q4ZW1GQzm-eoCraeWEqL5mvbgyv4zphLj8YHl1tcE=s1280",
+   "hash": "4e0561455d49494d",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f7f8f8",
+     "pct": 65
+    },
+    {
+     "hex": "#47bb77",
+     "pct": 15
+    },
+    {
+     "hex": "#36a665",
+     "pct": 8
+    },
+    {
+     "hex": "#4ac07c",
+     "pct": 5
+    },
+    {
+     "hex": "#91d2ae",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-io-yuka-android-screenshot-v2-2",
+   "appId": "gp-io-yuka-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2796,
+   "height": 1290,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZfsfbTmz7COEXHyfN-vH9Y9hOc_kS0tlj0NvaGMGvWve0cIIR-I4Biv_JkC4bHqJ9MqHiNWmKpLN7SJWKcdJ2USnSdig=s1280",
+   "hash": "96134d4d4d4d4d4d",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f6f7f6",
+     "pct": 62
+    },
+    {
+     "hex": "#47ba77",
+     "pct": 14
+    },
+    {
+     "hex": "#36a765",
+     "pct": 6
+    },
+    {
+     "hex": "#4ac07c",
+     "pct": 5
+    },
+    {
+     "hex": "#93d4af",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-io-yuka-android-screenshot-v2-3",
+   "appId": "gp-io-yuka-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2796,
+   "height": 1290,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYJdBhEXwrXzTeYHfQ6AKZ7ASAIyJhiZ65y8sis7Q6EA7bRimEixQYoVyXnI7BfsMr0NxZ_ZzBfMEmR51JdP2YHslKfWA=s1280",
+   "hash": "164561c1c9616565",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f5f6f6",
+     "pct": 50
+    },
+    {
+     "hex": "#47bb77",
+     "pct": 15
+    },
+    {
+     "hex": "#35a665",
+     "pct": 7
+    },
+    {
+     "hex": "#4ac07c",
+     "pct": 5
+    },
+    {
+     "hex": "#5e609a",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-io-yuka-android-screenshot-v2-4",
+   "appId": "gp-io-yuka-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2796,
+   "height": 1290,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha_ee5PFdrTGDCXvvHGv7KNDDivY2Ndb1Mhb7dlI79uyvGNxMbmICwy8Z6N2Myh6hIRgdoott5bLRCqR2AaTyMg1zVkCXs=s1280",
+   "hash": "160f517145554545",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f5f7f5",
+     "pct": 60
+    },
+    {
+     "hex": "#47bb78",
+     "pct": 14
+    },
+    {
+     "hex": "#36a766",
+     "pct": 8
+    },
+    {
+     "hex": "#4ac17d",
+     "pct": 6
+    },
+    {
+     "hex": "#93d2af",
+     "pct": 3
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-io-yuka-android-screenshot-v2-5",
+   "appId": "gp-io-yuka-android",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2796,
+   "height": 1290,
+   "imageUrl": "https://play-lh.googleusercontent.com/OXgMlW0g15tnWZjvHEN0-Xzt4YJ1sgl_JpdU8DRr04mb0XmtgylZIge5XGi7Xtod9Jpt8zAwD-ulQBd9aKpyHA=s1280",
+   "hash": "2b2b315971316262",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#f3f4f3",
+     "pct": 27
+    },
+    {
+     "hex": "#35a463",
+     "pct": 25
+    },
+    {
+     "hex": "#48b775",
+     "pct": 16
+    },
+    {
+     "hex": "#4bc17d",
+     "pct": 5
+    },
+    {
+     "hex": "#6fc895",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 2,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
@@ -1632632,7 +1637308,7 @@
    "tags": null,
    "version": 4,
    "firstSeenAt": "2026-12-15",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v4-1",
@@ -1632670,7 +1637346,7 @@
    "tags": null,
    "version": 4,
    "firstSeenAt": "2026-12-15",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v4-2",
@@ -1632708,7 +1637384,7 @@
    "tags": null,
    "version": 4,
    "firstSeenAt": "2026-12-15",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v4-3",
@@ -1632746,7 +1637422,7 @@
    "tags": null,
    "version": 4,
    "firstSeenAt": "2026-12-15",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v4-4",
@@ -1632784,7 +1637460,7 @@
    "tags": null,
    "version": 4,
    "firstSeenAt": "2026-12-15",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v4-5",
@@ -1632822,7 +1637498,7 @@
    "tags": null,
    "version": 4,
    "firstSeenAt": "2026-12-15",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v4-6",
@@ -1632860,7 +1637536,7 @@
    "tags": null,
    "version": 4,
    "firstSeenAt": "2026-12-15",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v4-7",
@@ -1632898,7 +1637574,7 @@
    "tags": null,
    "version": 4,
    "firstSeenAt": "2026-12-15",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v4-8",
@@ -1632936,7 +1637612,7 @@
    "tags": null,
    "version": 4,
    "firstSeenAt": "2026-12-15",
-   "lastSeenAt": null
+   "lastSeenAt": "2026-12-29"
   },
   {
    "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v4-9",
@@ -1632974,6 +1637650,386 @@
    "tags": null,
    "version": 4,
    "firstSeenAt": "2026-12-15",
+   "lastSeenAt": "2026-12-29"
+  },
+  {
+   "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v5-0",
+   "appId": "gp-photo-editor-photoeditor-photoeditorpro",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbDy_Kv7wRfyzrr7Kt15SBIMLpocf2USSmS2SsCTTRCG-X6AZr7b2W7_YoCCaOxZoyWZIsTPaxW4llAt7AB-Ns1kvQdGoYn=s1280",
+   "hash": "271374eccc23058f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#ada8a6",
+     "pct": 20
+    },
+    {
+     "hex": "#d6dae0",
+     "pct": 18
+    },
+    {
+     "hex": "#a9ccf1",
+     "pct": 11
+    },
+    {
+     "hex": "#1e1912",
+     "pct": 9
+    },
+    {
+     "hex": "#6c9dd4",
+     "pct": 7
+    }
+   ],
+   "tags": null,
+   "version": 5,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v5-1",
+   "appId": "gp-photo-editor-photoeditor-photoeditorpro",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/qVo6vivPaYiKZDEEJh8W6C0-l2YOmvG9g6UgvdJ7FFsXuX9-ZqpgGFXGDrhYLN_CAXpd1ua3aZF0dwlsli9w1vo=s1280",
+   "hash": "2b55cccecc558dcc",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#2b6a95",
+     "pct": 10
+    },
+    {
+     "hex": "#9c6269",
+     "pct": 9
+    },
+    {
+     "hex": "#9dcdeb",
+     "pct": 8
+    },
+    {
+     "hex": "#db6498",
+     "pct": 8
+    },
+    {
+     "hex": "#70b5e1",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 5,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v5-2",
+   "appId": "gp-photo-editor-photoeditor-photoeditorpro",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbt3miCQ1svbh4I4cCo7oBsNVRGhud81-HQ8q11BLPkLrWuzhfpP7izcZ7ZfpKKVvODF_VCK47QXIQoQ4ZNsFaGE2YntWQ=s1280",
+   "hash": "6d61733131474fd0",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#a8a29d",
+     "pct": 13
+    },
+    {
+     "hex": "#d0b298",
+     "pct": 11
+    },
+    {
+     "hex": "#91acc7",
+     "pct": 10
+    },
+    {
+     "hex": "#93715e",
+     "pct": 9
+    },
+    {
+     "hex": "#a98d70",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 5,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v5-3",
+   "appId": "gp-photo-editor-photoeditor-photoeditorpro",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/lkDQ1ulJM7wyRBsuJ4bfmpDgCuk_vJOkSN6er3OjtLMJLW9SyytnoZraCcRz8R0d-EKgmH-Z7buB0epnIHIzOw=s1280",
+   "hash": "23ed99139a999999",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#1f1a15",
+     "pct": 21
+    },
+    {
+     "hex": "#a16f55",
+     "pct": 12
+    },
+    {
+     "hex": "#6c6554",
+     "pct": 9
+    },
+    {
+     "hex": "#cd8e71",
+     "pct": 9
+    },
+    {
+     "hex": "#9c9e9f",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 5,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v5-4",
+   "appId": "gp-photo-editor-photoeditor-photoeditorpro",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/cDy1Sf7s6YjwtOFnYpOIV85a33sUuzpTZ754EBVU6p3xztzCiGrSBq7NL3TwegoDbKp8DxZCOUrps-A2_zVzPQ=s1280",
+   "hash": "2f29c98c8c4c4b11",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#23140c",
+     "pct": 19
+    },
+    {
+     "hex": "#d4b29f",
+     "pct": 15
+    },
+    {
+     "hex": "#9a6e57",
+     "pct": 13
+    },
+    {
+     "hex": "#f4ede7",
+     "pct": 11
+    },
+    {
+     "hex": "#af9d90",
+     "pct": 7
+    }
+   ],
+   "tags": null,
+   "version": 5,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v5-5",
+   "appId": "gp-photo-editor-photoeditor-photoeditorpro",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbTLUP4oCAr9lz8mtNO_STb1_Gz4aSCp_58EhfOP9ze2-VoWlumzHyqM4q2ISfbrvdp6nN4UN9GThY5YofytU7aNAGDWA=s1280",
+   "hash": "37bcd88a2a0c875f",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#626362",
+     "pct": 19
+    },
+    {
+     "hex": "#26221b",
+     "pct": 16
+    },
+    {
+     "hex": "#a19f9c",
+     "pct": 13
+    },
+    {
+     "hex": "#e4e2e0",
+     "pct": 12
+    },
+    {
+     "hex": "#d3b292",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 5,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v5-6",
+   "appId": "gp-photo-editor-photoeditor-photoeditorpro",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZRAILdebvDeRIXIQkPtUCqMX9F6fIIY0vRLxnkLv-2HHNf3cu5BCGwLv05ios0zT7KTYvLpn1aVD_ydRiDzulgBlrCnA=s1280",
+   "hash": "15e6868686969651",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#1d1a18",
+     "pct": 23
+    },
+    {
+     "hex": "#2e6b9f",
+     "pct": 9
+    },
+    {
+     "hex": "#6b4c28",
+     "pct": 7
+    },
+    {
+     "hex": "#956030",
+     "pct": 7
+    },
+    {
+     "hex": "#543019",
+     "pct": 6
+    }
+   ],
+   "tags": null,
+   "version": 5,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v5-7",
+   "appId": "gp-photo-editor-photoeditor-photoeditorpro",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "landscape",
+   "width": 2688,
+   "height": 1242,
+   "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbDzFRhpwF3LBheFzBdQpLv5BPGfRqxeV2sP-juK_pwuzxA0VeRC2rGFxhNNXWIaeJFSa-QuIt-bb7xXv--mO8GjGUmbsI=s1280",
+   "hash": "3782c818666c6d61",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#252218",
+     "pct": 11
+    },
+    {
+     "hex": "#a4a1a0",
+     "pct": 9
+    },
+    {
+     "hex": "#d6d5d6",
+     "pct": 9
+    },
+    {
+     "hex": "#595531",
+     "pct": 8
+    },
+    {
+     "hex": "#6a6656",
+     "pct": 8
+    }
+   ],
+   "tags": null,
+   "version": 5,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v5-8",
+   "appId": "gp-photo-editor-photoeditor-photoeditorpro",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920,
+   "imageUrl": "https://play-lh.googleusercontent.com/mX-ZF7OK06QM5W7tuqDhvLxnS5lWFX3DiR34Cd-gITn136a5yZnNpCshHar-dJG1vxYRUFHwBI3EfHVvCHUADpU=s1280",
+   "hash": "3161575515616111",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#130808",
+     "pct": 29
+    },
+    {
+     "hex": "#f5f5f5",
+     "pct": 28
+    },
+    {
+     "hex": "#a19d9e",
+     "pct": 6
+    },
+    {
+     "hex": "#581c28",
+     "pct": 6
+    },
+    {
+     "hex": "#a09aeb",
+     "pct": 4
+    }
+   ],
+   "tags": null,
+   "version": 5,
+   "firstSeenAt": "2026-12-29",
+   "lastSeenAt": null
+  },
+  {
+   "id": "gp-photo-editor-photoeditor-photoeditorpro-screenshot-v5-9",
+   "appId": "gp-photo-editor-photoeditor-photoeditorpro",
+   "kind": "screenshot",
+   "storefront": "us",
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920,
+   "imageUrl": "https://play-lh.googleusercontent.com/Mh6bpxUzg7EvPgLEJhEolzKzNhSxydqDToGFUfv5YZ23hJtmDhU9_M5dDDnEwkytLEXc_gPMWewbi46lzhVeBw=s1280",
+   "hash": "0203072567655545",
+   "headline": "",
+   "colors": [
+    {
+     "hex": "#17090b",
+     "pct": 34
+    },
+    {
+     "hex": "#566164",
+     "pct": 15
+    },
+    {
+     "hex": "#929a99",
+     "pct": 11
+    },
+    {
+     "hex": "#a1cfeb",
+     "pct": 9
+    },
+    {
+     "hex": "#54142c",
+     "pct": 7
+    }
+   ],
+   "tags": null,
+   "version": 5,
+   "firstSeenAt": "2026-12-29",
    "lastSeenAt": null
   },
   {
